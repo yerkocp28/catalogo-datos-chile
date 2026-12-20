@@ -1,0 +1,14 @@
+﻿codigo,nombre,usada_en
+DGS1,Tesoro EE.UU. 1 año,"finanzas-cuantitativas-banca, laboratorio-econometrico-chile, monitor-mercado-chile"
+DGS10,Tesoro EE.UU. 10 años,"finanzas-cuantitativas-banca, laboratorio-econometrico-chile, monitor-mercado-chile"
+DGS1MO,Tesoro EE.UU. 1 mes,"finanzas-cuantitativas-banca, laboratorio-econometrico-chile, monitor-mercado-chile"
+DGS2,Tesoro EE.UU. 2 años,"finanzas-cuantitativas-banca, laboratorio-econometrico-chile, monitor-mercado-chile"
+DGS20,Tesoro EE.UU. 20 años,"finanzas-cuantitativas-banca, laboratorio-econometrico-chile, monitor-mercado-chile"
+DGS3,Tesoro EE.UU. 3 años,"finanzas-cuantitativas-banca, laboratorio-econometrico-chile, monitor-mercado-chile"
+DGS30,Tesoro EE.UU. 30 años,"finanzas-cuantitativas-banca, laboratorio-econometrico-chile, monitor-mercado-chile"
+DGS3MO,Tesoro EE.UU. 3 meses,"finanzas-cuantitativas-banca, laboratorio-econometrico-chile, monitor-mercado-chile"
+DGS5,Tesoro EE.UU. 5 años,"finanzas-cuantitativas-banca, laboratorio-econometrico-chile, monitor-mercado-chile"
+DGS6MO,Tesoro EE.UU. 6 meses,"finanzas-cuantitativas-banca, laboratorio-econometrico-chile, monitor-mercado-chile"
+DGS7,Tesoro EE.UU. 7 años,"finanzas-cuantitativas-banca, laboratorio-econometrico-chile, monitor-mercado-chile"
+DTWEXBGS,"Dólar global, índice amplio",laboratorio-econometrico-chile
+VIXCLS,"VIX, volatilidad implícita del S&P 500",laboratorio-econometrico-chile

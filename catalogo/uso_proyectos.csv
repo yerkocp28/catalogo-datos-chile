@@ -1,0 +1,320 @@
+﻿proyecto,fuente,codigo,nombre
+monitor-mercado-chile,BCCh,F019.PPB.PRE.100.D,
+monitor-mercado-chile,BCCh,F019.PPB.PRE.41B.D,
+monitor-mercado-chile,BCCh,F022.BCLP.TIS.AN02.NO.Z.D,
+monitor-mercado-chile,BCCh,F022.BCLP.TIS.AN05.NO.Z.D,
+monitor-mercado-chile,BCCh,F022.BCLP.TIS.AN10.NO.Z.D,
+monitor-mercado-chile,BCCh,F022.BUF.TIS.AN02.UF.Z.D,
+monitor-mercado-chile,BCCh,F022.BUF.TIS.AN05.UF.Z.D,
+monitor-mercado-chile,BCCh,F022.BUF.TIS.AN10.UF.Z.D,
+monitor-mercado-chile,BCCh,F022.BUF.TIS.AN20.UF.Z.D,
+monitor-mercado-chile,BCCh,F022.BUF.TIS.AN30.UF.Z.D,
+monitor-mercado-chile,BCCh,F022.SPC.TIN.AN01.UF.Z.D,
+monitor-mercado-chile,BCCh,F022.SPC.TIN.AN02.NO.Z.D,
+monitor-mercado-chile,BCCh,F022.SPC.TIN.AN02.UF.Z.D,
+monitor-mercado-chile,BCCh,F022.SPC.TIN.AN03.NO.Z.D,
+monitor-mercado-chile,BCCh,F022.SPC.TIN.AN03.UF.Z.D,
+monitor-mercado-chile,BCCh,F022.SPC.TIN.AN04.NO.Z.D,
+monitor-mercado-chile,BCCh,F022.SPC.TIN.AN04.UF.Z.D,
+monitor-mercado-chile,BCCh,F022.SPC.TIN.AN05.NO.Z.D,
+monitor-mercado-chile,BCCh,F022.SPC.TIN.AN05.UF.Z.D,
+monitor-mercado-chile,BCCh,F022.SPC.TIN.AN10.NO.Z.D,
+monitor-mercado-chile,BCCh,F022.SPC.TIN.AN10.UF.Z.D,
+monitor-mercado-chile,BCCh,F022.SPC.TIN.AN20.UF.Z.D,
+monitor-mercado-chile,BCCh,F022.SPC.TPR.D090.NO.Z.D,
+monitor-mercado-chile,BCCh,F022.SPC.TPR.D180.NO.Z.D,
+monitor-mercado-chile,BCCh,F022.SPC.TPR.D360.NO.Z.D,
+monitor-mercado-chile,BCCh,F022.TIB.TIP.D001.NO.Z.D,
+monitor-mercado-chile,BCCh,F022.TPM.TIN.D001.NO.Z.D,
+monitor-mercado-chile,BCCh,F072.CLP.EUR.N.O.D,
+monitor-mercado-chile,BCCh,F073.TCO.PRE.Z.D,
+monitor-mercado-chile,BCCh,F073.UFF.PRE.Z.D,
+monitor-mercado-chile,BCCh,F089.EOF.TPM.12MS.D,
+monitor-mercado-chile,BCCh,F089.EOF.TPM.24MS.D,
+monitor-mercado-chile,BCCh,F089.EOF.TPM.MA.D,
+monitor-mercado-chile,FRED,DGS1,Tesoro EE.UU. 1 año
+monitor-mercado-chile,FRED,DGS10,Tesoro EE.UU. 10 años
+monitor-mercado-chile,FRED,DGS1MO,Tesoro EE.UU. 1 mes
+monitor-mercado-chile,FRED,DGS2,Tesoro EE.UU. 2 años
+monitor-mercado-chile,FRED,DGS20,Tesoro EE.UU. 20 años
+monitor-mercado-chile,FRED,DGS3,Tesoro EE.UU. 3 años
+monitor-mercado-chile,FRED,DGS30,Tesoro EE.UU. 30 años
+monitor-mercado-chile,FRED,DGS3MO,Tesoro EE.UU. 3 meses
+monitor-mercado-chile,FRED,DGS5,Tesoro EE.UU. 5 años
+monitor-mercado-chile,FRED,DGS6MO,Tesoro EE.UU. 6 meses
+monitor-mercado-chile,FRED,DGS7,Tesoro EE.UU. 7 años
+laboratorio-econometrico-chile,BCCh,F019.PPB.PRE.100.D,
+laboratorio-econometrico-chile,BCCh,F019.PPB.PRE.37.D,
+laboratorio-econometrico-chile,BCCh,F019.PPB.PRE.40.M,
+laboratorio-econometrico-chile,BCCh,F019.PPB.PRE.41B.D,
+laboratorio-econometrico-chile,BCCh,F019.PPB.PRE.44.D,
+laboratorio-econometrico-chile,BCCh,F019.PPB.PRE.45.D,
+laboratorio-econometrico-chile,BCCh,F019.TPM.TIN.10.D,
+laboratorio-econometrico-chile,BCCh,F019.TPM.TIN.20.D,
+laboratorio-econometrico-chile,BCCh,F019.TPM.TIN.BRA.D,
+laboratorio-econometrico-chile,BCCh,F022.BCLP.TIS.AN02.NO.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.BCLP.TIS.AN05.NO.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.BCLP.TIS.AN10.NO.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.BUF.TIS.AN02.UF.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.BUF.TIS.AN05.UF.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.BUF.TIS.AN10.UF.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.BUF.TIS.AN20.UF.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.BUF.TIS.AN30.UF.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.CEMP.STO.Z.*.CLP.M,Colocaciones a empresas
+laboratorio-econometrico-chile,BCCh,F022.CMXBI.STO.Z.*.CLP.M,Colocaciones de comercio exterior
+laboratorio-econometrico-chile,BCCh,F022.COL.STO.Z.*.CLP.M,Colocaciones
+laboratorio-econometrico-chile,BCCh,F022.COMBI.STO.Z.*.CLP.M,Colocaciones comerciales
+laboratorio-econometrico-chile,BCCh,F022.CONBI.STO.Z.*.CLP.M,Colocaciones de consumo
+laboratorio-econometrico-chile,BCCh,F022.CTOBI.STO.Z.*.CLP.M,Colocaciones totales por tipo de deudor
+laboratorio-econometrico-chile,BCCh,F022.DBC1.STO.Z.*.CLP.M,Documentos del Banco Central
+laboratorio-econometrico-chile,BCCh,F022.DEP1.STO.Z.*.CLP.M,Depósitos y captaciones en pesos
+laboratorio-econometrico-chile,BCCh,F022.DEP2.STO.Z.*.CLP.M,Depósitos y captaciones en moneda extranjera
+laboratorio-econometrico-chile,BCCh,F022.DEPMN1.STO.Z.*.CLP.M,Depósitos en moneda nacional
+laboratorio-econometrico-chile,BCCh,F022.DEPOC1.STO.Z.*.CLP.M,Depósitos a plazo en pesos
+laboratorio-econometrico-chile,BCCh,F022.DEPOV1.STO.Z.*.CLP.M,Depósitos a la vista en pesos
+laboratorio-econometrico-chile,BCCh,F022.DEV2.STO.Z.*.CLP.M,Depósitos a la vista en moneda extranjera
+laboratorio-econometrico-chile,BCCh,F022.DIFP1.STO.Z.*.CLP.M,Documentos de otras instituciones financieras
+laboratorio-econometrico-chile,BCCh,F022.DOIN1.STO.Z.*.CLP.M,Otras inversiones en moneda nacional
+laboratorio-econometrico-chile,BCCh,F022.DOL1.STO.Z.*.CLP.M,Letras de crédito
+laboratorio-econometrico-chile,BCCh,F022.DPZ2.STO.Z.*.CLP.M,Depósitos a plazo en moneda extranjera
+laboratorio-econometrico-chile,BCCh,F022.DTGR1.STO.Z.*.CLP.M,Documentos de la Tesorería
+laboratorio-econometrico-chile,BCCh,F022.DTO.STO.Z.*.CLP.M,Depósitos totales
+laboratorio-econometrico-chile,BCCh,F022.DVR1.STO.Z.*.CLP.M,Ventas con pacto de retrocompra
+laboratorio-econometrico-chile,BCCh,F022.GPCR.STO.Z.*.CLP.M,Gasto por pérdidas crediticias
+laboratorio-econometrico-chile,BCCh,F022.IFCR.STO.Z.*.CLP.M,Instrumentos de capital regulatorio emitidos
+laboratorio-econometrico-chile,BCCh,F022.IFD.STO.Z.*.CLP.M,Instrumentos de deuda (inversiones)
+laboratorio-econometrico-chile,BCCh,F022.IFDE.STO.Z.*.CLP.M,Instrumentos de deuda emitidos
+laboratorio-econometrico-chile,BCCh,F022.IFE2.STO.Z.*.CLP.M,Inversiones en el exterior
+laboratorio-econometrico-chile,BCCh,F022.INC.STO.Z.*.CLP.M,Comisiones netas
+laboratorio-econometrico-chile,BCCh,F022.IOP.STO.Z.*.CLP.M,Ingresos operacionales
+laboratorio-econometrico-chile,BCCh,F022.MIR.STO.Z.*.CLP.M,Margen de intereses y reajustes
+laboratorio-econometrico-chile,BCCh,F022.OCB.STO.Z.*.CLP.M,Obligaciones con bancos
+laboratorio-econometrico-chile,BCCh,F022.OIN.STO.Z.*.CLP.M,Otros ingresos
+laboratorio-econometrico-chile,BCCh,F022.RAP.STO.Z.*.CLP.M,Resultado atribuible a los propietarios
+laboratorio-econometrico-chile,BCCh,F022.REC.STO.Z.*.CLP.M,Resultado del ejercicio
+laboratorio-econometrico-chile,BCCh,F022.RFN.STO.Z.*.CLP.M,Resultado financiero neto
+laboratorio-econometrico-chile,BCCh,F022.ROAI.STO.Z.*.CLP.M,Resultado operacional
+laboratorio-econometrico-chile,BCCh,F022.ROPC.STO.Z.*.CLP.M,Resultado operacional antes de pérdidas crediticias
+laboratorio-econometrico-chile,BCCh,F022.SPC.TIN.AN01.UF.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.SPC.TIN.AN02.NO.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.SPC.TIN.AN02.UF.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.SPC.TIN.AN03.NO.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.SPC.TIN.AN03.UF.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.SPC.TIN.AN04.NO.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.SPC.TIN.AN04.UF.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.SPC.TIN.AN05.NO.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.SPC.TIN.AN05.UF.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.SPC.TIN.AN10.NO.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.SPC.TIN.AN10.UF.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.SPC.TIN.AN20.UF.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.SPC.TPR.D090.NO.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.SPC.TPR.D180.NO.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.SPC.TPR.D360.NO.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.SWFW.TAS.E1X1.Z.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.SWFW.TAS.E3X2.Z.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.SWFW.TAS.E5X5.Z.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.TAC.STO.Z.*.CLP.M,Activos totales
+laboratorio-econometrico-chile,BCCh,F022.TGO.STO.Z.*.CLP.M,Gastos operacionales
+laboratorio-econometrico-chile,BCCh,F022.TIB.TIP.D001.NO.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.TIFE2.STO.Z.*.CLP.M,Inversiones en moneda extranjera
+laboratorio-econometrico-chile,BCCh,F022.TIFN1.STO.Z.*.CLP.M,Inversiones en moneda nacional
+laboratorio-econometrico-chile,BCCh,F022.TPA.STO.Z.*.CLP.M,Pasivos totales
+laboratorio-econometrico-chile,BCCh,F022.TPAT.STO.Z.*.CLP.M,Patrimonio
+laboratorio-econometrico-chile,BCCh,F022.TPM.TIN.D001.NO.Z.D,
+laboratorio-econometrico-chile,BCCh,F022.VIVBI.STO.Z.*.CLP.M,Colocaciones de vivienda
+laboratorio-econometrico-chile,BCCh,F032.IMC.IND.Z.Z.EP18.03.Z.1.M,
+laboratorio-econometrico-chile,BCCh,F032.IMC.IND.Z.Z.EP18.N03.Z.1.M,
+laboratorio-econometrico-chile,BCCh,F032.IMC.IND.Z.Z.EP18.Z.Z.0.M,
+laboratorio-econometrico-chile,BCCh,F032.IMC.IND.Z.Z.EP18.Z.Z.1.M,
+laboratorio-econometrico-chile,BCCh,F049.DES.TAS.INE.10.M,
+laboratorio-econometrico-chile,BCCh,F072.CLP.BRL.N.O.D,
+laboratorio-econometrico-chile,BCCh,F072.CLP.CNY.N.O.D,
+laboratorio-econometrico-chile,BCCh,F072.CLP.EUR.N.O.D,
+laboratorio-econometrico-chile,BCCh,F072.CLP.GBP.N.O.D,
+laboratorio-econometrico-chile,BCCh,F072.CLP.JPY.N.O.D,
+laboratorio-econometrico-chile,BCCh,F072.CLP.MXN.N.O.D,
+laboratorio-econometrico-chile,BCCh,F073.TCM.IND.199502.D,
+laboratorio-econometrico-chile,BCCh,F073.TCO.PRE.Z.D,
+laboratorio-econometrico-chile,BCCh,F073.TCR.IND.199101.M,
+laboratorio-econometrico-chile,BCCh,F073.UFF.PRE.Z.D,
+laboratorio-econometrico-chile,BCCh,F089.EOF.TPM.12MS.D,
+laboratorio-econometrico-chile,BCCh,F089.EOF.TPM.24MS.D,
+laboratorio-econometrico-chile,BCCh,F089.IMC.V12.10.M,
+laboratorio-econometrico-chile,BCCh,F089.IPC.V12.14.M,
+laboratorio-econometrico-chile,BCCh,F089.IPC.V12.15.M,
+laboratorio-econometrico-chile,BCCh,F089.TPM.TAS.11.M,
+laboratorio-econometrico-chile,BCCh,G073.IPC.IND.2023.M,
+laboratorio-econometrico-chile,BCCh,G073.IPC.V12.2023.M,
+laboratorio-econometrico-chile,BCCh,G073.IPC.VAR.2023.M,
+laboratorio-econometrico-chile,BCCh,G073.IPCSV.V12.2023.M,
+laboratorio-econometrico-chile,CMF,CMF_BCOS_IND_BASILEA3_CAPBAS_APR_AGIFI_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_BCOS_IND_BASILEA3_CAPN1_APR_AGIFI_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_BCOS_IND_BASILEA3_PATEFE_APR_AGIFI_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_BCOS_IND_LIQ_LCR_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_BCOS_IND_LIQ_NSFR_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_CARDETER_CONSOL_CCA_AGIFI_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_CARDETER_CONSOL_CCA_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_CARDETER_CONSOL_CCO_AGIFI_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_CARDETER_CONSOL_CCO_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_CARDETER_CONSOL_CCS_AGIFI_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_CARDETER_CONSOL_CCS_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_CARDETER_CONSOL_CHV_AGIFI_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_CARDETER_CONSOL_CHV_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_CARDETER_CONSOL_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_MOR_90DMAS_CONSOL_CCO_AGIFI_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_MOR_90DMAS_CONSOL_CCO_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_MOR_90DMAS_CONSOL_CCS_AGIFI_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_MOR_90DMAS_CONSOL_CCS_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_MOR_90DMAS_CONSOL_CHV_AGIFI_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_MOR_90DMAS_CONSOL_CHV_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_MOR_90DMAS_CONSOL_COL_AGIFI_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_MOR_90DMAS_CONSOL_COL_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_MOR_90DMAS_CONSOL_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_RIESGOCRED_PROV_ALL_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_RIESGOCRED_PROV_CCA_AGIFI_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_RIESGOCRED_PROV_CCA_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_RIESGOCRED_PROV_CCO_AGIFI_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_RIESGOCRED_PROV_CCS_AGIFI_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,CMF,CMF_CONT_RIESGOCRED_PROV_CHV_AGIFI_STO_RAZ_PORC_MONT,
+laboratorio-econometrico-chile,FRED,DGS1,Tesoro EE.UU. 1 año
+laboratorio-econometrico-chile,FRED,DGS10,Tesoro EE.UU. 10 años
+laboratorio-econometrico-chile,FRED,DGS1MO,Tesoro EE.UU. 1 mes
+laboratorio-econometrico-chile,FRED,DGS2,Tesoro EE.UU. 2 años
+laboratorio-econometrico-chile,FRED,DGS20,Tesoro EE.UU. 20 años
+laboratorio-econometrico-chile,FRED,DGS3,Tesoro EE.UU. 3 años
+laboratorio-econometrico-chile,FRED,DGS30,Tesoro EE.UU. 30 años
+laboratorio-econometrico-chile,FRED,DGS3MO,Tesoro EE.UU. 3 meses
+laboratorio-econometrico-chile,FRED,DGS5,Tesoro EE.UU. 5 años
+laboratorio-econometrico-chile,FRED,DGS6MO,Tesoro EE.UU. 6 meses
+laboratorio-econometrico-chile,FRED,DGS7,Tesoro EE.UU. 7 años
+laboratorio-econometrico-chile,FRED,DTWEXBGS,"Dólar global, índice amplio"
+laboratorio-econometrico-chile,FRED,VIXCLS,"VIX, volatilidad implícita del S&P 500"
+benchmark-bancario-chile,BCCh,F022.CEMP.STO.Z.*.CLP.M,Colocaciones a empresas
+benchmark-bancario-chile,BCCh,F022.CMXBI.STO.Z.*.CLP.M,Colocaciones de comercio exterior
+benchmark-bancario-chile,BCCh,F022.COL.STO.Z.*.CLP.M,Colocaciones
+benchmark-bancario-chile,BCCh,F022.COMBI.STO.Z.*.CLP.M,Colocaciones comerciales
+benchmark-bancario-chile,BCCh,F022.CONBI.STO.Z.*.CLP.M,Colocaciones de consumo
+benchmark-bancario-chile,BCCh,F022.CTOBI.STO.Z.*.CLP.M,Colocaciones totales por tipo de deudor
+benchmark-bancario-chile,BCCh,F022.DBC1.STO.Z.*.CLP.M,Documentos del Banco Central
+benchmark-bancario-chile,BCCh,F022.DEP1.STO.Z.*.CLP.M,Depósitos y captaciones en moneda nacional
+benchmark-bancario-chile,BCCh,F022.DEP2.STO.Z.*.CLP.M,Depósitos y captaciones en moneda extranjera
+benchmark-bancario-chile,BCCh,F022.DEPMN1.STO.Z.*.CLP.M,Depósitos en moneda nacional
+benchmark-bancario-chile,BCCh,F022.DEPOC1.STO.Z.*.CLP.M,Depósitos a plazo en moneda nacional
+benchmark-bancario-chile,BCCh,F022.DEPOV1.STO.Z.*.CLP.M,Depósitos a la vista en moneda nacional
+benchmark-bancario-chile,BCCh,F022.DEV2.STO.Z.*.CLP.M,Depósitos a la vista en moneda extranjera
+benchmark-bancario-chile,BCCh,F022.DIFP1.STO.Z.*.CLP.M,Documentos de otras instituciones financieras
+benchmark-bancario-chile,BCCh,F022.DOIN1.STO.Z.*.CLP.M,Otras inversiones en moneda nacional
+benchmark-bancario-chile,BCCh,F022.DOL1.STO.Z.*.CLP.M,Letras de crédito
+benchmark-bancario-chile,BCCh,F022.DPZ2.STO.Z.*.CLP.M,Depósitos a plazo en moneda extranjera
+benchmark-bancario-chile,BCCh,F022.DTGR1.STO.Z.*.CLP.M,Documentos de la Tesorería
+benchmark-bancario-chile,BCCh,F022.DTO.STO.Z.*.CLP.M,Depósitos totales
+benchmark-bancario-chile,BCCh,F022.DVR1.STO.Z.*.CLP.M,Ventas con pacto de retrocompra
+benchmark-bancario-chile,BCCh,F022.GPCR.STO.Z.*.CLP.M,Gasto por pérdidas crediticias
+benchmark-bancario-chile,BCCh,F022.IFCR.STO.Z.*.CLP.M,Instrumentos de capital regulatorio emitidos
+benchmark-bancario-chile,BCCh,F022.IFD.STO.Z.*.CLP.M,Instrumentos de deuda (inversiones)
+benchmark-bancario-chile,BCCh,F022.IFDE.STO.Z.*.CLP.M,Instrumentos de deuda emitidos
+benchmark-bancario-chile,BCCh,F022.IFE2.STO.Z.*.CLP.M,Inversiones en el exterior
+benchmark-bancario-chile,BCCh,F022.INC.STO.Z.*.CLP.M,Comisiones netas
+benchmark-bancario-chile,BCCh,F022.IOP.STO.Z.*.CLP.M,Ingresos operacionales
+benchmark-bancario-chile,BCCh,F022.MIR.STO.Z.*.CLP.M,Margen de intereses y reajustes
+benchmark-bancario-chile,BCCh,F022.OCB.STO.Z.*.CLP.M,Obligaciones con bancos
+benchmark-bancario-chile,BCCh,F022.OIN.STO.Z.*.CLP.M,Otros ingresos
+benchmark-bancario-chile,BCCh,F022.RAP.STO.Z.*.CLP.M,Resultado atribuible a los propietarios
+benchmark-bancario-chile,BCCh,F022.REC.STO.Z.*.CLP.M,Resultado del ejercicio
+benchmark-bancario-chile,BCCh,F022.RFN.STO.Z.*.CLP.M,Resultado financiero neto
+benchmark-bancario-chile,BCCh,F022.ROAI.STO.Z.*.CLP.M,Resultado operacional
+benchmark-bancario-chile,BCCh,F022.ROPC.STO.Z.*.CLP.M,Resultado operacional antes de pérdidas crediticias
+benchmark-bancario-chile,BCCh,F022.TAC.STO.Z.*.CLP.M,Activos totales
+benchmark-bancario-chile,BCCh,F022.TGO.STO.Z.*.CLP.M,Gastos operacionales
+benchmark-bancario-chile,BCCh,F022.TIFE2.STO.Z.*.CLP.M,Inversiones en moneda extranjera
+benchmark-bancario-chile,BCCh,F022.TIFN1.STO.Z.*.CLP.M,Inversiones en moneda nacional
+benchmark-bancario-chile,BCCh,F022.TPA.STO.Z.*.CLP.M,Pasivos totales
+benchmark-bancario-chile,BCCh,F022.TPAT.STO.Z.*.CLP.M,Patrimonio
+benchmark-bancario-chile,BCCh,F022.VIVBI.STO.Z.*.CLP.M,Colocaciones de vivienda
+benchmark-bancario-chile,BCCh,F073.TCO.PRE.Z.D,
+benchmark-bancario-chile,BCCh,F073.UFF.PRE.Z.D,
+benchmark-bancario-chile,CMF,CMF_BCOS_IND_BASILEA3_CAPBAS_APR_AGIFI_STO_RAZ_PORC_MONT,
+benchmark-bancario-chile,CMF,CMF_BCOS_IND_BASILEA3_CAPN1_APR_AGIFI_STO_RAZ_PORC_MONT,
+benchmark-bancario-chile,CMF,CMF_BCOS_IND_BASILEA3_PATEFE_APR_AGIFI_STO_RAZ_PORC_MONT,
+benchmark-bancario-chile,CMF,CMF_BCOS_IND_LIQ_LCR_STO_RAZ_PORC_MONT,
+benchmark-bancario-chile,CMF,CMF_BCOS_IND_LIQ_NSFR_STO_RAZ_PORC_MONT,
+benchmark-bancario-chile,CMF,CMF_CONT_CARDETER_CONSOL_CCA_AGIFI_STO_RAZ_PORC_MONT,
+benchmark-bancario-chile,CMF,CMF_CONT_CARDETER_CONSOL_CCO_AGIFI_STO_RAZ_PORC_MONT,
+benchmark-bancario-chile,CMF,CMF_CONT_CARDETER_CONSOL_CCS_AGIFI_STO_RAZ_PORC_MONT,
+benchmark-bancario-chile,CMF,CMF_CONT_CARDETER_CONSOL_CHV_AGIFI_STO_RAZ_PORC_MONT,
+benchmark-bancario-chile,CMF,CMF_CONT_MOR_90DMAS_CONSOL_CCO_AGIFI_STO_RAZ_PORC_MONT,
+benchmark-bancario-chile,CMF,CMF_CONT_MOR_90DMAS_CONSOL_CCS_AGIFI_STO_RAZ_PORC_MONT,
+benchmark-bancario-chile,CMF,CMF_CONT_MOR_90DMAS_CONSOL_CHV_AGIFI_STO_RAZ_PORC_MONT,
+benchmark-bancario-chile,CMF,CMF_CONT_MOR_90DMAS_CONSOL_COL_AGIFI_STO_RAZ_PORC_MONT,
+benchmark-bancario-chile,CMF,CMF_CONT_RIESGOCRED_PROV_CCA_AGIFI_STO_RAZ_PORC_MONT,
+benchmark-bancario-chile,CMF,CMF_CONT_RIESGOCRED_PROV_CCO_AGIFI_STO_RAZ_PORC_MONT,
+benchmark-bancario-chile,CMF,CMF_CONT_RIESGOCRED_PROV_CCS_AGIFI_STO_RAZ_PORC_MONT,
+benchmark-bancario-chile,CMF,CMF_CONT_RIESGOCRED_PROV_CHV_AGIFI_STO_RAZ_PORC_MONT,
+finanzas-cuantitativas-banca,BCCh,F019.PPB.PRE.100.D,
+finanzas-cuantitativas-banca,BCCh,F019.PPB.PRE.40.M,
+finanzas-cuantitativas-banca,BCCh,F022.BCLP.TIS.AN02.NO.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.BCLP.TIS.AN05.NO.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.BCLP.TIS.AN10.NO.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.BUF.TIS.AN02.UF.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.BUF.TIS.AN05.UF.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.BUF.TIS.AN10.UF.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.BUF.TIS.AN20.UF.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.BUF.TIS.AN30.UF.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SPC.TIN.AN01.UF.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SPC.TIN.AN02.NO.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SPC.TIN.AN02.UF.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SPC.TIN.AN03.NO.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SPC.TIN.AN03.UF.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SPC.TIN.AN04.NO.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SPC.TIN.AN04.UF.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SPC.TIN.AN05.NO.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SPC.TIN.AN05.UF.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SPC.TIN.AN10.NO.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SPC.TIN.AN10.UF.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SPC.TIN.AN20.UF.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SPC.TPR.D090.NO.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SPC.TPR.D180.NO.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SPC.TPR.D360.NO.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SWFW.TAS.E1X1.Z.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SWFW.TAS.E3X2.Z.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.SWFW.TAS.E5X5.Z.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.TIB.TIP.D001.NO.Z.D,
+finanzas-cuantitativas-banca,BCCh,F022.TPM.TIN.D001.NO.Z.D,
+finanzas-cuantitativas-banca,BCCh,F073.TCO.PRE.Z.D,
+finanzas-cuantitativas-banca,BCCh,F073.UFF.PRE.Z.D,
+finanzas-cuantitativas-banca,BCCh,F074.IPC.VAR.Z.Z.C.M,
+finanzas-cuantitativas-banca,BCCh,F089.IPC.V12.14.M,
+finanzas-cuantitativas-banca,BCCh,F089.IPC.V12.15.M,
+finanzas-cuantitativas-banca,FRED,DGS1,Tesoro de EE.UU. 1a
+finanzas-cuantitativas-banca,FRED,DGS10,Tesoro de EE.UU. 10a
+finanzas-cuantitativas-banca,FRED,DGS1MO,Tesoro de EE.UU. 1m
+finanzas-cuantitativas-banca,FRED,DGS2,Tesoro de EE.UU. 2a
+finanzas-cuantitativas-banca,FRED,DGS20,Tesoro de EE.UU. 20a
+finanzas-cuantitativas-banca,FRED,DGS3,Tesoro de EE.UU. 3a
+finanzas-cuantitativas-banca,FRED,DGS30,Tesoro de EE.UU. 30a
+finanzas-cuantitativas-banca,FRED,DGS3MO,Tesoro de EE.UU. 3m
+finanzas-cuantitativas-banca,FRED,DGS5,Tesoro de EE.UU. 5a
+finanzas-cuantitativas-banca,FRED,DGS6MO,Tesoro de EE.UU. 6m
+finanzas-cuantitativas-banca,FRED,DGS7,Tesoro de EE.UU. 7a
+finanzas-cuantitativas-banca,Reserva Federal,feds200628,Curva Svensson del Tesoro de EE.UU.
+simulador-hipotecario,BCCh,F022.BCLP.TIS.AN02.NO.Z.D,
+simulador-hipotecario,BCCh,F022.BUF.TIS.AN02.UF.Z.D,
+simulador-hipotecario,BCCh,F022.BUF.TIS.AN05.UF.Z.D,
+simulador-hipotecario,BCCh,F022.BUF.TIS.AN10.UF.Z.D,
+simulador-hipotecario,BCCh,F022.PZCHV.PER50.Z.Z.Z.D,
+simulador-hipotecario,BCCh,F022.TPM.TIN.D001.NO.Z.D,
+simulador-hipotecario,BCCh,F022.VIV.TIP.MA03.UF.Z.D,
+simulador-hipotecario,BCCh,F022.VIV.TIP.MA03.UF.Z.M,
+simulador-hipotecario,BCCh,F034.IPVD.FLU.BCCH.2008.0.T,
+simulador-hipotecario,BCCh,F034.IPVDNEW.FLU.BCCH.2008.0.T,
+simulador-hipotecario,BCCh,F034.IPVDUSED.FLU.BCCH.2008.0.T,
+simulador-hipotecario,BCCh,F034.RPV.PER50.BCCH.Z.Z.T,
+simulador-hipotecario,BCCh,F034.RPV.PER75.BCCH.Z.Z.T,
+simulador-hipotecario,BCCh,F073.UFF.PRE.Z.D,
+simulador-hipotecario,BCCh,F074.IPC.V12.Z.EP23.C.M,
+simulador-hipotecario,BCCh,F074.IPC.VAR.Z.Z.C.M,
+simulador-hipotecario,BCCh,F089.IPC.V12.14.M,
+simulador-hipotecario,BCCh,F089.IPC.V12.15.M,
+simulador-hipotecario,CMF,SBIF_CHV_TIA_DAYL,
+simulador-hipotecario,CMF,SBIF_CHV_TIA_TRMS_DAYL,
+simulador-hipotecario,CMF,SBIF_FLJ_VIV_BANC_OPER_MHNE_TASA,

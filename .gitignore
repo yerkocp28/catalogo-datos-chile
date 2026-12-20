@@ -1,0 +1,26 @@
+# Entornos
+.venv/
+venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Respuestas crudas de las APIs: se regeneran con python -m generar.descargar
+generar/crudo/
+
+# Recibos de verificación de archify (se regeneran con finalize)
+flujo/*.finalize*.json
+flujo/*.browser-check.json
+flujo/*.delivery*.json
+
+# Credenciales locales: nunca se suben al repositorio
+api_banco_central.txt
+*credencial*
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

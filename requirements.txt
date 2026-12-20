@@ -1,0 +1,5 @@
+pandas>=2.2
+requests>=2.32
+# Paquetes propios: clientes de las APIs y códigos de tasas usados por los proyectos.
+dsaplicado @ git+https://github.com/yerkocp28/Data_Science_Aplicado.git
+cuantbanca @ git+https://github.com/yerkocp28/finanzas-cuantitativas-banca.git

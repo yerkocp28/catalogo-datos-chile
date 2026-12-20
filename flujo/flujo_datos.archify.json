@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "diagram_type": "dataflow",
+  "meta": {
+    "title": "Flujo de datos: de las APIs a las apps y reportes",
+    "locale": "es",
+    "output": "flujo/flujo_datos.html",
+    "quality_profile": "showcase",
+    "legend": {
+      "entries": {
+        "emphasis": {
+          "label": "datos BCCh y CMF"
+        },
+        "security": {
+          "label": "secretos de GitHub"
+        },
+        "dashed": {
+          "label": "descarga manual"
+        },
+        "default": {
+          "label": "otros datos"
+        }
+      }
+    }
+  },
+  "stages": [
+    {
+      "label": "APIs"
+    },
+    {
+      "label": "Clientes Python"
+    },
+    {
+      "label": "Cachés locales"
+    },
+    {
+      "label": "Proyectos"
+    },
+    {
+      "label": "Salidas"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "bde",
+      "type": "external",
+      "label": "Banco Central",
+      "sublabel": "BDE · SieteRestWS",
+      "stage": 0,
+      "row": 0,
+      "tag": "token"
+    },
+    {
+      "id": "best",
+      "type": "external",
+      "label": "CMF",
+      "sublabel": "API BEST",
+      "stage": 0,
+      "row": 1,
+      "tag": "x-api-key"
+    },
+    {
+      "id": "fred",
+      "type": "external",
+      "label": "FRED",
+      "sublabel": "St. Louis Fed",
+      "stage": 0,
+      "row": 2,
+      "tag": "api_key"
+    },
+    {
+      "id": "mindicador",
+      "type": "external",
+      "label": "mindicador.cl",
+      "sublabel": "indicadores del día",
+      "stage": 0,
+      "row": 3,
+      "tag": "sin clave"
+    },
+    {
+      "id": "fed",
+      "type": "external",
+      "label": "Reserva Federal",
+      "sublabel": "curva Svensson",
+      "stage": 0,
+      "row": 4,
+      "tag": "sin clave"
+    },
+    {
+      "id": "cli-bcch",
+      "type": "backend",
+      "label": "dsaplicado.bcch",
+      "sublabel": "ClienteBCCh",
+      "stage": 1,
+      "row": 0,
+      "tag": "pausa 0,3–1 s"
+    },
+    {
+      "id": "cli-cmf",
+      "type": "backend",
+      "label": "dsaplicado.cmf",
+      "sublabel": "ClienteCMF",
+      "stage": 1,
+      "row": 1,
+      "tag": "10/min · 100/día"
+    },
+    {
+      "id": "cli-datos",
+      "type": "backend",
+      "label": "dsaplicado.datos",
+      "sublabel": "cargar_fred · indicador",
+      "stage": 1,
+      "row": 2,
+      "tag": "120/min"
+    },
+    {
+      "id": "cli-cuant",
+      "type": "backend",
+      "label": "cuantbanca.datos",
+      "sublabel": "curvas y Svensson",
+      "stage": 1,
+      "row": 4,
+      "tag": "códigos de tasas"
+    },
+    {
+      "id": "actions",
+      "type": "cloud",
+      "label": "GitHub Actions",
+      "sublabel": "actualizar_datos.yml",
+      "stage": 2,
+      "row": 0,
+      "tag": "cron + secretos"
+    },
+    {
+      "id": "caches",
+      "type": "database",
+      "label": "Cachés CSV",
+      "sublabel": "carpeta datos/ de cada repo",
+      "stage": 2,
+      "row": 2,
+      "tag": "incremental"
+    },
+    {
+      "id": "monitor",
+      "type": "frontend",
+      "label": "Monitor de mercado",
+      "sublabel": "33 BCCh · 11 FRED",
+      "stage": 3,
+      "row": 0,
+      "tag": "Shiny"
+    },
+    {
+      "id": "lab",
+      "type": "frontend",
+      "label": "Laboratorio",
+      "sublabel": "econométrico · BCCh, CMF, FRED",
+      "stage": 3,
+      "row": 1,
+      "tag": "Shiny"
+    },
+    {
+      "id": "bench",
+      "type": "frontend",
+      "label": "Benchmark bancario",
+      "sublabel": "42 partidas · 17 cuadros",
+      "stage": 3,
+      "row": 2,
+      "tag": "Shiny"
+    },
+    {
+      "id": "finanzas",
+      "type": "frontend",
+      "label": "Finanzas",
+      "sublabel": "cuantitativas · 5 cuadernos",
+      "stage": 3,
+      "row": 3,
+      "tag": "cuadernos"
+    },
+    {
+      "id": "simulador",
+      "type": "frontend",
+      "label": "Simulador",
+      "sublabel": "hipotecario · 18 BCCh, 3 CMF",
+      "stage": 3,
+      "row": 4,
+      "tag": "HTML"
+    },
+    {
+      "id": "posit",
+      "type": "cloud",
+      "label": "Posit Connect Cloud",
+      "sublabel": "apps públicas",
+      "stage": 4,
+      "row": 0,
+      "tag": "republica en push"
+    },
+    {
+      "id": "github",
+      "type": "cloud",
+      "label": "GitHub",
+      "sublabel": "repos públicos",
+      "stage": 4,
+      "row": 2,
+      "tag": "app local · ipynb"
+    },
+    {
+      "id": "pagina",
+      "type": "frontend",
+      "label": "Página autónoma",
+      "sublabel": "dist/index.html",
+      "stage": 4,
+      "row": 4,
+      "tag": "sin servidor"
+    }
+  ],
+  "flows": [
+    {
+      "id": "f-bde",
+      "from": "bde",
+      "to": "cli-bcch",
+      "label": "GetSeries",
+      "classification": "token BCCH_TOKEN",
+      "variant": "emphasis"
+    },
+    {
+      "id": "f-best",
+      "from": "best",
+      "to": "cli-cmf",
+      "label": "cuadros ≤12 meses",
+      "classification": "CMF_API_KEY",
+      "variant": "emphasis"
+    },
+    {
+      "id": "f-fred",
+      "from": "fred",
+      "to": "cli-datos",
+      "label": "observations",
+      "classification": "FRED_API_KEY"
+    },
+    {
+      "id": "f-mind",
+      "from": "mindicador",
+      "to": "cli-datos",
+      "label": "JSON por año",
+      "classification": "abierta"
+    },
+    {
+      "id": "f-fed",
+      "from": "fed",
+      "to": "cli-cuant",
+      "label": "feds200628.csv",
+      "classification": "abierta"
+    },
+    {
+      "id": "f-c-bcch",
+      "from": "cli-bcch",
+      "to": "caches",
+      "label": "series BDE",
+      "classification": "pandas",
+      "variant": "emphasis"
+    },
+    {
+      "id": "f-c-cmf",
+      "from": "cli-cmf",
+      "to": "caches",
+      "label": "cuadros por banco",
+      "classification": "pandas",
+      "variant": "emphasis"
+    },
+    {
+      "id": "f-c-datos",
+      "from": "cli-datos",
+      "to": "caches",
+      "label": "Tesoro, VIX",
+      "classification": "pandas"
+    },
+    {
+      "id": "f-c-cuant",
+      "from": "cli-cuant",
+      "to": "caches",
+      "label": "curvas",
+      "classification": "pandas"
+    },
+    {
+      "id": "f-actions",
+      "from": "actions",
+      "to": "caches",
+      "label": "corre actualizar",
+      "classification": "secretos del repo",
+      "variant": "security"
+    },
+    {
+      "id": "f-p-monitor",
+      "from": "caches",
+      "to": "monitor",
+      "label": "panel.csv",
+      "classification": "diario"
+    },
+    {
+      "id": "f-p-lab",
+      "from": "caches",
+      "to": "lab",
+      "label": "diario, bancos",
+      "classification": "diario y mensual"
+    },
+    {
+      "id": "f-p-bench",
+      "from": "caches",
+      "to": "bench",
+      "label": "panel.csv.gz",
+      "classification": "mensual"
+    },
+    {
+      "id": "f-p-finanzas",
+      "from": "caches",
+      "to": "finanzas",
+      "label": "datos/ locales",
+      "classification": "manual",
+      "variant": "dashed"
+    },
+    {
+      "id": "f-p-sim",
+      "from": "caches",
+      "to": "simulador",
+      "label": "bcch/ y cmf/",
+      "classification": "manual",
+      "variant": "dashed"
+    },
+    {
+      "id": "f-o-monitor",
+      "from": "monitor",
+      "to": "posit",
+      "label": "push a main",
+      "classification": "commit de datos"
+    },
+    {
+      "id": "f-o-lab",
+      "from": "lab",
+      "to": "posit",
+      "label": "push a main",
+      "classification": "commit de datos"
+    },
+    {
+      "id": "f-o-bench",
+      "from": "bench",
+      "to": "github",
+      "label": "shiny run",
+      "classification": "uso local"
+    },
+    {
+      "id": "f-o-finanzas",
+      "from": "finanzas",
+      "to": "github",
+      "label": "cuadernos",
+      "classification": "CI de pruebas"
+    },
+    {
+      "id": "f-o-sim",
+      "from": "simulador",
+      "to": "pagina",
+      "label": "build",
+      "classification": "HTML autónomo"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Qué hay disponible",
+      "items": [
+        "Banco Central: 25.875 series en 29 temas; 13.329 con datos recientes",
+        "CMF: 38.009 series en 5.373 cuadros; 10.279 son por institución",
+        "FRED: 853.620 series en 340 publicaciones; 2.459 mencionan a Chile",
+        "mindicador.cl: 12 indicadores del día, sin clave"
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "Claves y límites",
+      "items": [
+        "BCCH_TOKEN, CMF_API_KEY y FRED_API_KEY se leen del entorno o del .env de Data_Science_Aplicado, sin mostrarlas",
+        "CMF: 10 consultas por minuto, 100 por día, 3.000 por mes y 12 meses por consulta",
+        "FRED: 120 consultas por minuto; Banco Central sin límite publicado",
+        "En GitHub Actions las claves son secretos de cada repositorio"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Actualización automática",
+      "items": [
+        "Monitor: lunes a viernes 23:30 UTC (BCCh y FRED)",
+        "Laboratorio: lunes a viernes 23:45 UTC; bancos y CMF el día 12",
+        "Benchmark: día 20 de cada mes (BCCh y CMF)",
+        "Actions hace commit de los CSV y Posit vuelve a publicar con cada push"
+      ]
+    },
+    {
+      "dot": "violet",
+      "title": "Este catálogo",
+      "items": [
+        "generar/descargar.py usa SearchSeries del Banco Central, el CSV público de la CMF y las rutas de estructura de FRED",
+        "No gasta cuota de la CMF: su catálogo es un archivo público",
+        "generar/uso_proyectos.py lee qué series pide cada repositorio"
+      ]
+    }
+  ]
+}

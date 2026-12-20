@@ -1,0 +1,82 @@
+﻿id,nivel,categoria_padre,nombre,n_subcategorias,n_series_directas
+32991,1,,"Money, Banking, & Finance",0,0
+22,2,"Money, Banking, & Finance",Interest Rates,25,1
+15,2,"Money, Banking, & Finance",Exchange Rates,5,0
+24,2,"Money, Banking, & Finance",Monetary Data,12,0
+46,2,"Money, Banking, & Finance",Financial Indicators,5,32
+23,2,"Money, Banking, & Finance",Banking,12,142
+32360,2,"Money, Banking, & Finance",Business Lending,9,0
+32145,2,"Money, Banking, & Finance",Foreign Exchange Intervention,0,21
+10,1,,"Population, Employment, & Labor Markets",0,0
+12,2,"Population, Employment, & Labor Markets",Current Population Survey (Household Survey),14,41
+11,2,"Population, Employment, & Labor Markets",Current Employment Statistics (Establishment Survey),22,0
+32250,2,"Population, Employment, & Labor Markets",ADP Employment,0,93
+33500,2,"Population, Employment, & Labor Markets",Education,0,6445
+33001,2,"Population, Employment, & Labor Markets",Income Distribution,0,515
+32241,2,"Population, Employment, & Labor Markets",Job Openings and Labor Turnover (JOLTS),6,6
+33509,2,"Population, Employment, & Labor Markets",Labor Market Conditions,0,914
+104,2,"Population, Employment, & Labor Markets",Population,2,58
+2,2,"Population, Employment, & Labor Markets",Productivity & Costs,23,0
+33831,2,"Population, Employment, & Labor Markets",Minimum Wage,0,51
+32240,2,"Population, Employment, & Labor Markets",Weekly Initial Claims,0,23
+33731,2,"Population, Employment, & Labor Markets",Tax Data,0,2095
+32992,1,,National Accounts,0,0
+18,2,National Accounts,National Income & Product Accounts,14,0
+5,2,National Accounts,Federal Government Debt,0,41
+32251,2,National Accounts,Flow of Funds,17,46253
+13,2,National Accounts,U.S. Trade & International Transactions,7,0
+1,1,,Production & Business Activity,0,0
+32262,2,Production & Business Activity,Business Cycle Expansions & Contractions,0,295
+33936,2,Production & Business Activity,Business Surveys,0,465
+32436,2,Production & Business Activity,Construction,0,144
+33940,2,Production & Business Activity,Emissions,0,60
+33955,2,Production & Business Activity,Expenditures,1,0
+33490,2,Production & Business Activity,Finance Companies,0,222
+32216,2,Production & Business Activity,Health Insurance,0,5
+97,2,Production & Business Activity,Housing,7,53187
+3,2,Production & Business Activity,Industrial Production & Capacity Utilization,1,2672
+32429,2,Production & Business Activity,Manufacturing,6,5063
+33959,2,Production & Business Activity,Patents,0,4708
+6,2,Production & Business Activity,Retail Trade,0,451
+33441,2,Production & Business Activity,Services,0,8509
+33492,2,Production & Business Activity,Technology,0,18
+33202,2,Production & Business Activity,Transportation,1,57
+33203,2,Production & Business Activity,Wholesale Trade,0,490
+32455,1,,Prices,0,0
+32217,2,Prices,Commodities,0,1969
+9,2,Prices,Consumer Price Indexes (CPI and PCE),10,136
+33913,2,Prices,Cryptocurrencies,0,5
+4,2,Prices,Employment Cost Index,0,417
+33717,2,Prices,Health Care Indexes,0,57
+32261,2,Prices,House Price Indexes,0,726
+31,2,Prices,Producer Price Indexes (PPI),2,15
+32220,2,Prices,Trade Indexes,3,0
+32263,1,,International Data,0,0
+32264,2,International Data,Countries,245,0
+32955,2,International Data,Geography,6,4
+32265,2,International Data,Indicators,13,0
+32956,2,International Data,Institutions,26,0
+3008,1,,U.S. Regional Data,0,0
+27281,2,U.S. Regional Data,States,53,0
+32043,2,U.S. Regional Data,Census Regions,4,0
+32061,2,U.S. Regional Data,BEA Regions,8,0
+32849,2,U.S. Regional Data,BLS Regions,7,0
+32071,2,U.S. Regional Data,Federal Reserve Districts,12,0
+32233,2,U.S. Regional Data,Freddie Mac Regions,5,0
+33060,1,,Academic Data,0,0
+33833,2,Academic Data,"Banking and Monetary Statistics, 1914-1941",2,0
+33951,2,Academic Data,"Daily Federal Funds Rate, 1928-54",0,4
+33825,2,Academic Data,Data on the nominal term structure model from Kim and Wright,0,40
+33201,2,Academic Data,Economic Policy Uncertainty,0,677
+33891,2,Academic Data,Historical Federal Reserve Data,0,124
+33839,2,Academic Data,A Millennium of Macroeconomic Data for the UK,7,0
+33061,2,Academic Data,NBER Macrohistory Database,16,0
+33934,2,Academic Data,"New England Textile Industry, 1815-1860",0,26
+33100,2,Academic Data,Penn World Table 7.1,18,0
+33402,2,Academic Data,Penn World Table 11.0,6,0
+8,2,Academic Data,Real-Time Population Survey,0,137
+33120,2,Academic Data,Recession Probabilities,0,9
+33442,2,Academic Data,Sticky Wages and Comovement,0,9
+34000,2,Academic Data,"The Effects of the 1930s HOLC ""Redlining"" Maps",0,20
+34309,2,Academic Data,U.S. Survey of Working Arrangements and Attitudes,0,20
+33123,2,Academic Data,"Weekly U.S. and State Bond Prices, 1855-1865",0,1

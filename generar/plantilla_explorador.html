@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explorador del catálogo de datos · APIs configuradas</title>
+<style>
+  :root {
+    --fondo: #f6f7f9; --superficie: #ffffff; --borde: #e3e6eb; --texto: #14181f; --secundario: #4a5361;
+    --tenue: #6b7480; --acento: #1f5fbf; --acento-suave: #e8f0fc; --fila: #f9fafb;
+    --bcch: #1f5fbf; --cmf: #b4541e; --fred: #2d7d46; --mind: #7a4fb0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fondo: #0f1216; --superficie: #171b21; --borde: #2a3039; --texto: #e8ebef; --secundario: #b3bac4;
+      --tenue: #8a929d; --acento: #6ea2f0; --acento-suave: #1b2a40; --fila: #1b2028;
+      --bcch: #6ea2f0; --cmf: #e58c55; --fred: #63b97d; --mind: #b28ae0;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--texto);
+         background: var(--fondo); }
+  header { padding: 28px 32px 8px; max-width: 1400px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .sub { color: var(--secundario); margin: 0; }
+  main { padding: 8px 32px 40px; max-width: 1400px; margin: 0 auto; }
+  .tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 18px 0; }
+  .tarjeta { background: var(--superficie); border: 1px solid var(--borde); border-radius: 10px; padding: 14px 16px;
+             cursor: pointer; transition: border-color .15s; }
+  .tarjeta:hover, .tarjeta.activa { border-color: var(--acento); }
+  .tarjeta .fuente { display: flex; align-items: center; gap: 8px; color: var(--secundario); font-size: 13px; }
+  .punto { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
+  .tarjeta .cifra { font-size: 26px; font-weight: 650; margin: 4px 0 0; font-variant-numeric: tabular-nums; }
+  .tarjeta .nota { color: var(--tenue); font-size: 12.5px; }
+  .filtros { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; background: var(--superficie);
+             border: 1px solid var(--borde); border-radius: 10px; padding: 12px; position: sticky; top: 0; z-index: 2; }
+  .filtros input[type=search] { flex: 1 1 340px; min-width: 240px; }
+  input[type=search], select { font: inherit; color: var(--texto); background: var(--fondo); border: 1px solid var(--borde);
+             border-radius: 7px; padding: 8px 10px; }
+  select { max-width: 330px; }
+  label.check { display: flex; align-items: center; gap: 6px; color: var(--secundario); white-space: nowrap; }
+  .estado { color: var(--secundario); margin: 14px 2px 8px; display: flex; justify-content: space-between; gap: 12px;
+            flex-wrap: wrap; }
+  table { width: 100%; border-collapse: collapse; background: var(--superficie); border: 1px solid var(--borde);
+          border-radius: 10px; overflow: hidden; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--borde); vertical-align: top; }
+  th { font-size: 12px; font-weight: 600; color: var(--tenue); text-transform: uppercase; letter-spacing: .04em;
+       background: var(--fila); }
+  tbody tr:hover { background: var(--fila); }
+  td.codigo { font: 12.5px/1.4 ui-monospace, "Cascadia Mono", Consolas, monospace; overflow-wrap: anywhere;
+              max-width: 320px; }
+  td.codigo button { all: unset; cursor: pointer; color: var(--acento); }
+  td.codigo button:hover { text-decoration: underline; }
+  .detalle { color: var(--tenue); font-size: 12.5px; margin-top: 2px; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--secundario);
+          white-space: nowrap; }
+  .uso { font-size: 12px; color: var(--secundario); }
+  .uso span { display: inline-block; background: var(--acento-suave); color: var(--texto); border-radius: 5px;
+              padding: 1px 6px; margin: 0 4px 3px 0; white-space: nowrap; }
+  .periodo { white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--secundario); font-size: 12.5px; }
+  .no-vigente { color: var(--tenue); font-style: italic; }
+  .mas { display: block; margin: 16px auto; font: inherit; padding: 8px 18px; border-radius: 7px; cursor: pointer;
+         border: 1px solid var(--borde); background: var(--superficie); color: var(--texto); }
+  .mas:hover { border-color: var(--acento); }
+  .aviso { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); background: var(--texto);
+           color: var(--fondo); padding: 8px 14px; border-radius: 8px; opacity: 0; transition: opacity .2s;
+           pointer-events: none; }
+  .aviso.visible { opacity: .95; }
+  footer { color: var(--tenue); font-size: 12.5px; margin-top: 24px; }
+  footer a { color: var(--acento); }
+  .cargando { padding: 40px; text-align: center; color: var(--secundario); }
+  mark { background: #ffe58a; color: inherit; border-radius: 2px; }
+  @media (prefers-color-scheme: dark) { mark { background: #6b5a14; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Catálogo de datos de las APIs configuradas</h1>
+  <p class="sub">Banco Central de Chile (BDE), CMF (API BEST), FRED y mindicador.cl · catálogo generado el __FECHA__</p>
+</header>
+<main>
+  <section class="tarjetas" id="tarjetas" aria-label="Resumen por fuente"></section>
+  <section class="filtros" aria-label="Filtros">
+    <input type="search" id="buscar" placeholder="Busca por nombre o código: tasa hipotecaria, F022.TPM, morosidad consumo, Santander…" autofocus>
+    <select id="fuente" aria-label="Fuente"><option value="">Todas las fuentes</option></select>
+    <select id="grupo" aria-label="Tema, entidad o grupo"><option value="">Todos los temas</option></select>
+    <select id="frecuencia" aria-label="Frecuencia"><option value="">Todas las frecuencias</option></select>
+    <label class="check"><input type="checkbox" id="vigentes"> Solo vigentes</label>
+    <label class="check"><input type="checkbox" id="usadas"> Solo usadas en proyectos</label>
+  </section>
+  <div class="estado"><span id="conteo">Cargando…</span><span id="ayuda">Haz clic en un código para copiarlo.</span></div>
+  <table>
+    <thead><tr><th>Fuente</th><th>Código</th><th>Serie</th><th>Tema o entidad</th><th>Frecuencia</th><th>Período</th><th>Usada en</th></tr></thead>
+    <tbody id="filas"><tr><td colspan="7" class="cargando">Descomprimiendo el catálogo…</td></tr></tbody>
+  </table>
+  <button class="mas" id="mas" hidden>Mostrar 100 más</button>
+  <footer>
+    Tablas completas: <a href="bde_series.csv">bde_series.csv</a> · <a href="cmf_series.csv">cmf_series.csv</a> ·
+    <a href="cmf_cuadros.csv">cmf_cuadros.csv</a> · <a href="fred_series_chile.csv">fred_series_chile.csv</a> ·
+    <a href="fred_publicaciones.csv">fred_publicaciones.csv</a> · <a href="uso_proyectos.csv">uso_proyectos.csv</a>.
+    Vigente: último dato dentro de 180 días (diaria), 1 año (mensual), 18 meses (trimestral) o 3 años (anual).
+    La CMF no publica fechas en su catálogo, por eso sus series no tienen período.
+  </footer>
+</main>
+<div class="aviso" id="aviso" role="status"></div>
+<script id="datos" type="application/octet-stream">__DATOS__</script>
+<script>
+(async () => {
+  const FUENTES = {
+    BCCh: { nombre: "Banco Central (BDE)", color: "var(--bcch)" },
+    CMF: { nombre: "CMF (API BEST)", color: "var(--cmf)" },
+    FRED: { nombre: "FRED", color: "var(--fred)" },
+    mindicador: { nombre: "mindicador.cl", color: "var(--mind)" },
+  };
+  const PAGINA = 100;
+  const $ = (id) => document.getElementById(id);
+  const fmt = new Intl.NumberFormat("es-CL");
+  const normalizar = (t) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const escapar = (t) => t.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  const b64 = $("datos").textContent.trim();
+  const bytes = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
+  const flujo = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+  const datos = await new Response(flujo).json();
+  const dic = datos.diccionario;
+
+  const filas = [];
+  for (const b of datos.bloques) {
+    for (let i = 0; i < b.codigo.length; i++) {
+      filas.push({
+        fuente: b.fuente, codigo: b.codigo[i], nombre: b.nombre[i], grupo: dic[b.grupo[i]],
+        detalle: dic[b.detalle[i]], frecuencia: dic[b.frecuencia[i]], inicio: b.inicio[i], fin: b.fin[i],
+        vigente: b.vigente[i], usada: dic[b.usada[i]], texto: null,
+      });
+    }
+  }
+
+  // Tarjetas de resumen por fuente.
+  const porFuente = {};
+  for (const f of filas) {
+    const r = (porFuente[f.fuente] ||= { n: 0, vigentes: 0, usadas: 0 });
+    r.n++; if (f.vigente === 1) r.vigentes++; if (f.usada) r.usadas++;
+  }
+  const notas = {
+    BCCh: (r) => `${fmt.format(r.vigentes)} vigentes · ${fmt.format(r.usadas)} usadas en proyectos`,
+    CMF: (r) => `${fmt.format(datos.resumen.cuadros_cmf)} cuadros · ${fmt.format(r.usadas)} usadas en proyectos`,
+    FRED: (r) => `${fmt.format(filas.filter((f) => f.fuente === "FRED" && f.grupo === "Series sobre Chile").length)} sobre Chile · ${fmt.format(r.usadas)} usadas en proyectos`,
+    mindicador: () => "indicadores del día, sin clave",
+  };
+  $("tarjetas").innerHTML = Object.entries(porFuente).map(([f, r]) => `
+    <div class="tarjeta" data-fuente="${f}" role="button" tabindex="0">
+      <div class="fuente"><span class="punto" style="background:${FUENTES[f].color}"></span>${FUENTES[f].nombre}</div>
+      <div class="cifra">${fmt.format(r.n)}</div>
+      <div class="nota">${notas[f](r)}</div>
+    </div>`).join("");
+
+  for (const f of Object.keys(porFuente)) $("fuente").add(new Option(FUENTES[f].nombre, f));
+
+  function opciones(select, valores, todos) {
+    const actual = select.value;
+    const conteo = new Map();
+    for (const v of valores) conteo.set(v, (conteo.get(v) || 0) + 1);
+    select.innerHTML = "";
+    select.add(new Option(todos, ""));
+    [...conteo.entries()].sort((a, b) => a[0].localeCompare(b[0], "es")).forEach(([v, n]) => {
+      if (v) select.add(new Option(`${v} (${fmt.format(n)})`, v));
+    });
+    select.value = conteo.has(actual) ? actual : "";
+  }
+
+  function actualizarOpciones() {
+    const fuente = $("fuente").value;
+    const base = fuente ? filas.filter((f) => f.fuente === fuente) : filas;
+    opciones($("grupo"), base.map((f) => f.grupo), "Todos los temas");
+    opciones($("frecuencia"), base.map((f) => f.frecuencia), "Todas las frecuencias");
+    document.querySelectorAll(".tarjeta").forEach((t) => t.classList.toggle("activa", t.dataset.fuente === fuente));
+  }
+
+  let resultado = [], mostradas = 0, terminos = [];
+
+  function filtrar() {
+    const fuente = $("fuente").value, grupo = $("grupo").value, frecuencia = $("frecuencia").value;
+    const vigentes = $("vigentes").checked, usadas = $("usadas").checked;
+    terminos = normalizar($("buscar").value.trim()).split(/\s+/).filter(Boolean);
+    resultado = filas.filter((f) => {
+      if (fuente && f.fuente !== fuente) return false;
+      if (grupo && f.grupo !== grupo) return false;
+      if (frecuencia && f.frecuencia !== frecuencia) return false;
+      if (vigentes && f.vigente === 0) return false;
+      if (usadas && !f.usada) return false;
+      if (terminos.length) {
+        f.texto ??= normalizar(`${f.codigo} ${f.nombre} ${f.grupo} ${f.detalle}`);
+        for (const t of terminos) if (!f.texto.includes(t)) return false;
+      }
+      return true;
+    });
+    mostradas = 0;
+    $("filas").innerHTML = "";
+    pintar();
+  }
+
+  function resaltar(texto) {
+    let html = escapar(texto);
+    if (!terminos.length || texto.length > 400) return html;
+    const plano = normalizar(texto);
+    const marcas = [];
+    for (const t of terminos) {
+      let i = plano.indexOf(t);
+      while (i >= 0) { marcas.push([i, i + t.length]); i = plano.indexOf(t, i + t.length); }
+    }
+    if (!marcas.length) return html;
+    marcas.sort((a, b) => a[0] - b[0]);
+    let salida = "", pos = 0;
+    for (const [a, b] of marcas) {
+      if (a < pos) continue;
+      salida += escapar(texto.slice(pos, a)) + "<mark>" + escapar(texto.slice(a, b)) + "</mark>";
+      pos = b;
+    }
+    return salida + escapar(texto.slice(pos));
+  }
+
+  function pintar() {
+    const parte = resultado.slice(mostradas, mostradas + PAGINA);
+    const html = parte.map((f) => {
+      const periodo = f.inicio || f.fin
+        ? `${f.inicio ? f.inicio.slice(0, 7) : "…"} – ${f.fin ? f.fin.slice(0, 7) : "…"}` : "";
+      const vig = f.vigente === 0 ? ' <span class="no-vigente">sin datos recientes</span>' : "";
+      const uso = f.usada ? f.usada.split(", ").map((p) => `<span>${escapar(p.replace(/-chile$/, ""))}</span>`).join("") : "";
+      return `<tr>
+        <td><span class="chip"><span class="punto" style="background:${FUENTES[f.fuente].color}"></span>${f.fuente}</span></td>
+        <td class="codigo"><button data-codigo="${escapar(f.codigo)}" title="Copiar código">${resaltar(f.codigo).replace(/([._])/g, "$1<wbr>")}</button></td>
+        <td>${resaltar(f.nombre)}${f.detalle ? `<div class="detalle">${resaltar(f.detalle)}</div>` : ""}</td>
+        <td>${escapar(f.grupo)}</td>
+        <td>${escapar(f.frecuencia)}</td>
+        <td class="periodo">${periodo}${vig}</td>
+        <td class="uso">${uso}</td></tr>`;
+    }).join("");
+    $("filas").insertAdjacentHTML("beforeend", html);
+    mostradas += parte.length;
+    if (!resultado.length) $("filas").innerHTML = '<tr><td colspan="7" class="cargando">Sin resultados. Prueba con menos palabras o quita filtros.</td></tr>';
+    $("conteo").textContent = `${fmt.format(resultado.length)} series · mostrando ${fmt.format(mostradas)}`;
+    $("mas").hidden = mostradas >= resultado.length;
+  }
+
+  let espera;
+  $("buscar").addEventListener("input", () => { clearTimeout(espera); espera = setTimeout(filtrar, 180); });
+  $("fuente").addEventListener("change", () => { actualizarOpciones(); filtrar(); });
+  for (const id of ["grupo", "frecuencia", "vigentes", "usadas"]) $(id).addEventListener("change", filtrar);
+  $("mas").addEventListener("click", pintar);
+  $("tarjetas").addEventListener("click", (e) => {
+    const t = e.target.closest(".tarjeta"); if (!t) return;
+    $("fuente").value = $("fuente").value === t.dataset.fuente ? "" : t.dataset.fuente;
+    actualizarOpciones(); filtrar();
+  });
+  $("tarjetas").addEventListener("keydown", (e) => { if (e.key === "Enter") e.target.click(); });
+  $("filas").addEventListener("click", async (e) => {
+    const b = e.target.closest("button[data-codigo]"); if (!b) return;
+    try { await navigator.clipboard.writeText(b.dataset.codigo); avisar(`Copiado: ${b.dataset.codigo}`); }
+    catch { avisar("No se pudo copiar; selecciona el código a mano."); }
+  });
+  function avisar(texto) {
+    const a = $("aviso"); a.textContent = texto; a.classList.add("visible");
+    clearTimeout(avisar.t); avisar.t = setTimeout(() => a.classList.remove("visible"), 1600);
+  }
+
+  actualizarOpciones();
+  filtrar();
+})().catch((error) => {
+  document.getElementById("filas").innerHTML =
+    `<tr><td colspan="7" class="cargando">No se pudo abrir el catálogo: ${error.message}. Usa un navegador actualizado (Chrome, Edge, Firefox o Safari recientes).</td></tr>`;
+});
+</script>
+</body>
+</html>

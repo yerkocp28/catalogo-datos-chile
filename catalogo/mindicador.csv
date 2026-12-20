@@ -1,0 +1,13 @@
+﻿codigo,nombre,unidad,ultima_fecha,ultimo_valor
+uf,Unidad de fomento (UF),Pesos,2026-12-20,41590.13
+ivp,Indice de valor promedio (IVP),Pesos,2026-12-20,43005.41
+dolar,Dólar observado,Pesos,2026-12-18,1012.7
+dolar_intercambio,Dólar acuerdo,Pesos,2014-11-13,758.87
+euro,Euro,Pesos,2026-12-18,1084.96
+ipc,Indice de Precios al Consumidor (IPC),Porcentaje,2025-12-01,-0.2
+utm,Unidad Tributaria Mensual (UTM),Pesos,2026-12-01,72802.0
+imacec,Imacec,Porcentaje,2026-10-01,-1.7
+tpm,Tasa Política Monetaria (TPM),Porcentaje,2026-12-18,4.75
+libra_cobre,Libra de Cobre,Dólar,2026-12-18,5.25
+tasa_desempleo,Tasa de desempleo,Porcentaje,2026-10-01,9.98
+bitcoin,Bitcoin,Dólar,2026-12-07,47490.39

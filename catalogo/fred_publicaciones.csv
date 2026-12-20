@@ -1,0 +1,341 @@
+﻿id,nombre,n_series,comunicado_prensa,enlace
+346,Small Area Income and Poverty Estimates,81007,True,https://www.census.gov/programs-surveys/saipe.html
+205,Main Economic Indicators,80216,False,http://www.oecd-ilibrary.org/economics/data/main-economic-indicators/main-economic-indicators-complete-database_data-00052-en
+429,County Population Estimates By Race And Ethnicity,65971,False,
+462,Housing Inventory Core Metrics,64459,True,https://www.realtor.com/research/data/
+308,"State and Metro Area Employment, Hours, and Earnings",62144,False,http://www.bls.gov/sae/
+52,Z.1 Financial Accounts of the United States,48690,True,http://www.federalreserve.gov/releases/z1/
+397,Gross Domestic Product by County,26806,True,https://www.bea.gov/data/gdp/gdp-by-county
+116,Unemployment in States and Local Areas (all other areas),26010,False,http://www.bls.gov/lau/home.htm
+463,Market Hotness Index,26000,True,https://www.realtor.com/research/reports/hottest-markets/
+358,Number of Exporters and Known Value for All Countries on a State-by-State Basis,21379,True,
+140,Gross Domestic Product by State,20520,True,https://www.bea.gov/data/gdp/gdp-state
+490,Industry Productivity,19545,True,https://www.bls.gov/mfp/
+479,Consumer Expenditure Surveys,18514,True,https://www.bls.gov/cex/
+53,Gross Domestic Product,12715,True,https://www.bea.gov/data/gdp/gross-domestic-product
+46,Producer Price Index,12323,True,http://www.bls.gov/ppi/
+370,Financial Access Survey,9793,False,http://data.imf.org/?sk=E5DCAB7E-A5CA-4892-A6EA-598B5463A34C
+330,Educational Attainment,9741,False,https://www.census.gov/programs-surveys/acs/
+328,Nasdaq Daily Index Data,9702,False,https://www.nasdaq.com/
+275,Global Financial Development,9378,False,https://www.worldbank.org/en/publication/gfdr
+112,State Employment and Unemployment,9014,True,http://www.bls.gov/sae
+362,Quarterly Census of Employment and Wages,7714,True,http://www.bls.gov/cew/home.htm
+251,Harmonized Indices of Consumer Prices (HICP),7598,False,https://ec.europa.eu/eurostat/web/hicp
+234,World Development Indicators,7375,False,https://datacatalog.worldbank.org/search/dataset/0037712
+175,Personal Income by County,6689,True,https://www.bea.gov/data/income-saving/personal-income-by-county
+289,Service Annual Survey,6302,True,https://www.census.gov/programs-surveys/sas.html
+258,Penn World Table 7.1,5890,False,http://www.rug.nl/research/ggdc/data/pwt/pwt-7.1
+327,International Debt Securities,5685,False,https://data.bis.org/topics/IDS
+868,Annual Integrated Economic Survey (AIES),5582,True,https://www.census.gov/newsroom/press-releases/2026/aies-time-series-data.html
+332,Weekly and Hourly Earnings from the Current Population Survey,5466,False,http://www.bls.gov/cps/earnings.htm
+461,Energy-Related CO2 Emissions by State,4932,True,https://www.eia.gov/environment/emissions/carbon/index.php
+10,Consumer Price Index,4609,True,http://www.bls.gov/cpi/
+285,Penn World Table 11.0,4574,True,https://www.rug.nl/ggdc/productivity/pwt/
+113,Metropolitan Area Employment and Unemployment,4420,True,http://www.bls.gov/sae/
+3,Treasury International Capital: Continuous Securities Long Term (CSLT),4260,False,https://home.treasury.gov/data/treasury-international-capital-tic-system
+148,Housing Units Authorized By Building Permits,3756,False,https://www.census.gov/construction/bps/
+403,Real Personal Income for States,3747,True,https://www.bea.gov/data/income-saving/real-personal-income-states
+50,Employment Situation,3571,True,http://www.bls.gov/ces/
+485,U.S. Granted Utility Patents by Counties and CBSAs,3463,False,https://www.uspto.gov/web/offices/ac/ido/oeip/taf/reports.htm
+119,Annual Estimates of the Population for Counties,3176,False,http://www.census.gov/popest/
+430,County Median Age,3143,False,
+406,Homeownership Rate,3143,False,
+399,Net Migration Flows for Counties and County Equivalents in the United States,3143,True,https://www.census.gov/topics/population/migration/guidance/county-to-county-migration-flows.html
+413,Burdened Households,3143,False,
+415,Mean Commute Time,3143,False,https://www.census.gov/programs-surveys/acs/
+416,County Poverty Status,3143,False,
+419,Racial Dissimilarity Index,3142,False,
+412,Single Parent Households with Children,3142,False,
+408,Disconnected Youth,3142,False,https://www.census.gov/programs-surveys/acs/
+414,Income Inequality,3140,False,
+409,Equifax Credit Quality,3139,False,
+417,Preventable Hospital Admissions,3102,False,https://atlasdata.dartmouth.edu/static/research_data_archive
+433,Age-Adjusted Premature Death Rate,3091,True,https://www.cdc.gov/nchs/nvss/deaths.htm
+431,Premature Death Rate,3091,False,https://www.cdc.gov/nchs/nvss/deaths.htm
+55,Reports of Condition and Income for All Insured U.S. Commercial Banks,3053,True,https://cdr.ffiec.gov/public/
+257,NBER Macrohistory Database,3036,False,http://www.nber.org/macrohistory/
+171,House Price Index,2928,False,http://www.fhfa.gov/DataTools/Downloads/Pages/House-Price-Index.aspx
+410,Offenses Known to Law Enforcement,2896,False,https://ucr.fbi.gov/ucr-publications
+391,Personal Consumption Expenditures by State,2880,True,https://www.bea.gov/data/consumer-spending/state
+443,Business Formation Statistics,2816,True,https://www.census.gov/econ/bfs/index.html
+110,Personal Income by State,2803,True,https://www.bea.gov/data/income-saving/personal-income-by-state
+13,G.17 Industrial Production and Capacity Utilization,2672,True,http://www.federalreserve.gov/releases/g17/
+434,Quarterly Financial Report,2530,True,https://www.census.gov/econ/qfr/
+216,E.2 Survey of Terms of Business Lending,2425,True,http://www.federalreserve.gov/releases/e2/
+432,New Patent Assignments,2291,False,https://assignment.uspto.gov/patent/index.html#/patent/search
+239,International Financial Statistics,2057,False,http://www.imf.org/external/data.htm
+388,"Banking and Monetary Statistics, 1914-1941",1993,False,https://fraser.stlouisfed.org/title/38
+22,H.8 Assets and Liabilities of Commercial Banks in the United States,1938,True,http://www.federalreserve.gov/releases/h8/
+298,Texas Employment Data,1650,True,https://www.dallasfed.org/research/econdata/tx-emp
+454,Average Price Data,1479,True,https://www.bls.gov/cpi/factsheets/average-prices.htm
+20,H.4.1 Factors Affecting Reserve Balances,1473,True,http://www.federalreserve.gov/releases/h41/
+143,Annual Survey of State Government Tax Collections,1440,False,https://www.census.gov/programs-surveys/stc.html
+188,U.S. Import and Export Price Indexes,1426,True,http://www.bls.gov/mxp/
+455,Quarterly Summary of State & Local Tax Revenue,1398,True,https://www.census.gov/programs-surveys/qtax.html
+571,Senior Credit Officer Opinion Survey on Dealer Financing Terms,1398,True,https://www.federalreserve.gov/data/scoos.htm
+486,"U.S. Granted Patents by States, Territories, and Countries",1245,False,https://www.uspto.gov/web/offices/ac/ido/oeip/taf/reports_stco.htm
+107,Total Factor Productivity for Major Industries,1141,True,https://www.bls.gov/productivity/home.htm
+325,Credit to Non-Financial Sector,1130,False,https://data.bis.org/topics/TOTAL_CREDIT
+369,Sub-Saharan Africa Regional Economic Outlook,1110,False,http://data.imf.org/?sk=5778F645-51FB-4F37-A775-B8FECD6BC69B
+288,Quarterly Services Survey,1092,True,http://www.census.gov/services/
+476,Job Postings on Indeed,893,True,http://press.indeed.com/
+439,Mean Household Wages Adjusted by Cost of Living,812,False,https://www.census.gov/programs-surveys/acs/
+95,"Manufacturer's Shipments, Inventories, and Orders (M3) Survey",762,True,http://www.census.gov/indicator/www/m3/
+353,Alternative Measures of Labor Underutilization for States,714,True,http://www.bls.gov/lau/stalt.htm
+368,Middle East and Central Asia Regional Economic Outlook,650,False,http://data.imf.org/?sk=4CC54C86-F659-4B16-ABF5-FAB77D52D2E6&ss=1390030109571
+191,Senior Loan Officer Opinion Survey on Bank Lending Practices,639,True,http://www.federalreserve.gov/boarddocs/SnLoanSurvey/
+477,Monthly State Retail Sales,624,True,https://www.census.gov/retail/state_retail_sales.html
+331,Gross Domestic Product by Industry,609,True,https://www.bea.gov/data/gdp/gdp-industry
+470,World Uncertainty Index,584,False,https://worlduncertaintyindex.com/data/
+51,U.S. International Trade in Goods and Services,565,True,https://www.census.gov/foreign-trade/Press-Release/current_press_release/index.html
+49,U.S. International Transactions,550,True,https://www.bea.gov/data/intl-trade-investment/international-transactions
+192,Job Openings and Labor Turnover Survey,540,True,http://www.bls.gov/jlt/
+468,Weekly Business Formation Statistics,448,True,https://www.census.gov/econ/bfs/index.html
+1,Small Business Credit Survey,418,True,https://www.fedsmallbusiness.org/about
+11,Employment Cost Index,417,True,http://www.bls.gov/ncs/ect
+111,Annual Estimates of the Population of Metropolitan and Micropolitan Statistical Areas,412,False,http://www.census.gov/popest/
+367,Western Hemisphere Regional Economic Outlook,406,False,http://data.imf.org/?sk=3E40CD07-7BD1-404F-BFCE-24018D2D85D2
+97,New Residential Sales,386,True,http://www.census.gov/construction/nrs/
+453,Distributional Financial Accounts,381,False,https://www.federalreserve.gov/releases/efa/efa-distributional-financial-accounts.htm
+267,National Accounts - GDP (Eurostat),342,True,https://ec.europa.eu/eurostat/web/national-accounts
+366,Asia and Pacific Regional Economic Outlook,333,False,http://data.imf.org/?sk=ABFF6C02-73A8-475C-89CC-AD515033E662
+449,"U.S. Trade in Goods by State, by NAICS-Based Product",324,True,https://www.census.gov/foreign-trade/statistics/state/index.html
+152,Health Insurance Coverage,320,False,https://www.census.gov/data/tables/time-series/demo/health-insurance/historical-series/hib.html
+436,Monthly Retail Trade and Food Services,304,True,https://www.census.gov/retail/index.html
+242,Recession Indicators Series,291,False,http://www.oecd.org/std/leading-indicators/oecdcompositeleadingindicatorsreferenceturningpointsandcomponentseries.htm
+230,International Comparisons of Manufacturing Productivity and Unit Labor Cost Trends,285,True,http://www.bls.gov/ilc/#productivity
+47,Productivity and Costs,282,True,http://www.bls.gov/lpc/
+203,International Comparisons of Annual Labor Force Statistics,280,False,http://www.bls.gov/fls/flscomparelf.htm
+374,Texas Manufacturing Outlook Survey,272,True,https://www.dallasfed.org/research/surveys/tmos
+18,H.15 Selected Interest Rates,270,True,http://www.federalreserve.gov/releases/h15/
+231,Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks,264,True,http://www.federalreserve.gov/releases/chargeoff/default.htm
+336,Selected Property Price Series,244,False,https://data.bis.org/topics/RPP
+183,Gasoline and Diesel Fuel Update,240,False,http://www.eia.gov/petroleum/gasdiesel/
+377,Texas Retail Outlook Survey,224,True,https://www.dallasfed.org/research/surveys/tssos
+360,Health Care Satellite Account,222,False,https://www.bea.gov/products/health-care
+290,Monthly Wholesale Trade: Sales and Inventories,220,True,http://www.census.gov/wholesale/index.html
+249,Income and Poverty in the United States,219,True,https://www.census.gov/topics/income-poverty.html
+316,G.20 Finance Companies,219,True,http://www.federalreserve.gov/releases/g20/
+469,State Unemployment Insurance Weekly Claims Report,212,True,https://oui.doleta.gov/unemploy/DataDashboard.asp
+402,Corporate Bond Yield Curve,204,False,https://home.treasury.gov/data/treasury-coupon-issues-and-corporate-bond-yield-curve/corporate-bond-yield-curve
+86,Commercial Paper,202,True,http://www.federalreserve.gov/releases/cp/
+209,ICE BofA Indices,192,False,https://www.theice.com/market-data/indices
+365,Primary Commodity Prices,189,False,https://www.imf.org/en/Research/commodity-prices
+401,SOI Tax Stats - Historical Data Tables,187,False,https://www.irs.gov/statistics/soi-tax-stats-historical-data-tables
+384,Characteristics of Minimum Wage Workers,183,False,http://www.bls.gov/cps/earnings.htm#minwage
+199,S&P Cotality Case-Shiller Home Price Indices,181,True,https://www.spglobal.com/spdji/en/index-family/indicators/sp-corelogic-case-shiller/sp-corelogic-case-shiller-composite/#overview
+228,Quarterly Starts and Completions by Purpose and Design,180,False,http://www.census.gov/construction/nrc/pdf/quarterly_starts_completions.pdf
+321,Empire State Manufacturing Survey,176,True,http://www.newyorkfed.org/survey/empire/empiresurvey_overview.html
+319,BIS Effective Exchange Rate Indices,175,False,https://www.bis.org/statistics/eer/index.htm
+351,Manufacturing Business Outlook Survey,168,True,https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/manufacturing-business-outlook-survey
+356,Fixed Assets,161,True,https://www.bea.gov/data/investment-fixed-assets
+21,H.6 Money Stock Measures,161,True,http://www.federalreserve.gov/releases/h6/
+204,International Comparisons of GDP per Capita and per Hour,160,True,http://www.bls.gov/fls/intl_gdp_capita_gdp_hour.htm
+376,Texas Service Sector Outlook Survey,160,True,https://www.dallasfed.org/research/surveys/tssos
+478,Pandemic Claims Weekly Report,159,True,https://oui.doleta.gov/unemploy/DataDashboard.asp
+14,G.19 Consumer Credit,159,True,https://www.federalreserve.gov/releases/g19/
+144,Residential Vacancies and Homeownership Annual Statistics,156,False,http://www.census.gov/housing/hvs/
+482,FDIC Quarterly Banking Profile,153,True,https://www.fdic.gov/analysis/quarterly-banking-profile/
+54,Personal Income and Outlays,144,True,https://www.bea.gov/data/income-saving/personal-income
+229,Construction Spending,144,True,http://www.census.gov/construction/c30/c30index.html
+329,Education Statistics,144,False,http://data.worldbank.org/data-catalog/ed-stats
+447,FR Y-14M Large Bank Credit Card and Mortgage Data,142,True,https://www.philadelphiafed.org/surveys-and-data/large-bank-credit-card-and-mortgage-data
+6,Real-Time Population Survey: Generative Artificial Intelligence Adoption Tracker,137,True,https://www.genaiadoptiontracker.com
+260,CredAbility Consumer Distress Index,134,False,http://www.clearpoint.org/resource-center/consumer-distress-index/
+194,ADP National Employment Report,129,True,http://www.adpemploymentreport.com/
+352,Nonmanufacturing Business Outlook Survey,128,True,https://www.philadelphiafed.org/research-and-data/regional-economy/nonmanufacturing-business-outlook-survey
+389,A Millennium of Macroeconomic Data for the UK,128,False,https://www.bankofengland.co.uk/statistics/research-datasets
+27,New Residential Construction,121,True,http://www.census.gov/construction/nrc/
+481,The Federal Reserve System's Weekly Balance Sheet Since 1914,118,True,https://sites.krieger.jhu.edu/iae/files/2018/07/Federal-Reserve-Systems-Weekly-Balance-Sheet-Since-1914.pdf
+24,Database of Global Economic Indicators,110,False,https://www.dallasfed.org/research/international/dgei
+446,Labor Force Participation by State,102,True,https://www.bls.gov/lau/rdscnp16.htm
+240,World Economic Outlook,99,False,http://www.imf.org/external/ns/cs.aspx?id=28
+317,National Rates and Rate Caps - Monthly Update,95,False,http://www.fdic.gov/regulations/resources/rates/index.html
+296,Housing Vacancies and Homeownership,92,True,http://www.census.gov/housing/hvs/
+9,Advance Monthly Sales for Retail and Food Services,90,True,http://www.census.gov/retail/
+334,Labor Force Status Flows from the Current Population Survey,90,True,http://www.bls.gov/cps/cps_flows.htm
+279,Economic Policy Uncertainty,86,False,http://www.policyuncertainty.com/
+5,Survey of Household Economics and Decisionmaking (SHED),85,False,https://www.federalreserve.gov/consumerscommunities/shed.htm
+72,Daily Treasury Inflation-Indexed Securities,78,False,
+118,"Annual Estimates of the Population for the U.S. and States, and for Puerto Rico",73,False,http://www.census.gov/popest/
+333,Chicago Fed Midwest Economy Index,70,True,https://www.chicagofed.org/publications/mei/index
+637,Wage Growth Tracker,69,True,https://www.atlantafed.org/chcs/wage-growth-tracker
+343,Metro Area Economic Conditions Indexes,68,False,http://research.stlouisfed.org/wp/more/2014-046/
+326,Summary of Economic Projections,63,False,http://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+741,Bankrate Consumer Polls,63,True,
+190,Primary Mortgage Market Survey,60,True,http://www.freddiemac.com/pmms/
+206,Quarterly National Accounts,58,False,http://www.oecd-ilibrary.org/economics/data/oecd-national-accounts-statistics_na-data-en
+450,Quarterly Survey of Public Pensions,57,True,https://www.census.gov/programs-surveys/qspp.html
+322,Business Leaders Survey,56,True,http://www.newyorkfed.org/survey/business_leaders/bls_overview.html
+428,DHI Hiring Indicators,56,False,http://dhihiringindicators.com/
+503,Zillow Home Value Index (ZHVI),52,True,https://www.zillow.com/research/data/
+19,H.3 Aggregate Reserves of Depository Institutions and the Monetary Base,51,True,http://www.federalreserve.gov/releases/h3/
+208,State Leading Indexes,51,True,https://www.philadelphiafed.org/research-and-data/regional-economy/indexes/leading/
+109,State Coincident Indexes,51,True,https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/state-coincident-indexes
+387,Minimum Wage Rate by State,51,False,https://www.dol.gov/whd/minwage/america.htm
+349,Transportation Services Index and Seasonally-Adjusted Transportation Data,51,False,https://data.bts.gov/Research-and-Statistics/Transportation-Services-Index-and-Seasonally-Adjus/bw6n-ddqk
+382,Real Trade-Weighted Value of the Dollar by U.S. State,50,True,https://www.dallasfed.org/research/econdata/rtwvd.aspx
+386,GDPNow,47,True,https://www.atlantafed.org/research-and-data/data/gdpnow
+153,BEA Regions Health Insurance Coverage,45,False,http://www.census.gov/data/tables/time-series/demo/health-insurance/historical-series/hib.html
+291,Existing Home Sales,44,True,http://www.realtor.org/topics/existing-home-sales
+212,Spot Prices,44,False,https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm
+238,Financial Soundness Indicators,43,False,http://data.imf.org/?sk=9F855EAE-C765-405E-9C9A-A9DC2C1FEE47
+435,Advance Economic Indicators,42,True,https://www.census.gov/econ/indicators/index.html
+71,Weekly Treasury Inflation-Indexed Securities,41,False,
+354,An Arbitrage-Free Three-Factor Term Structure Model and the Recent Behavior of Long-Term Yields and Distant-Horizon Forward Rates,40,False,https://www.federalreserve.gov/data/three-factor-nominal-term-structure-model.htm
+25,Manufacturing and Trade Inventories and Sales,40,True,http://www.census.gov/mtis/www/mtis.html
+202,International Unemployment Rates and Employment Indexes,39,False,http://www.bls.gov/fls/intl_unemployment_rates_monthly.htm
+304,Interest Rate Spreads,36,False,
+500,Inflation Expectations,35,False,https://www.clevelandfed.org/indicators-and-data/inflation-expectations
+17,H.10 Foreign Exchange Rates,33,True,http://www.federalreserve.gov/releases/h10/
+286,Federal Recovery Programs and BEA Statistics,33,True,https://www.bea.gov/recovery
+93,"Supplemental Estimates, Motor Vehicles",33,True,https://www.bea.gov/data/gdp/gross-domestic-product#collapse86
+138,BEA Regions Employment and Unemployment,32,False,
+359,U.S. International Investment Position,32,True,https://www.bea.gov/data/intl-trade-investment/international-investment-position
+379,Temporary Open Market Operations,31,False,https://www.newyorkfed.org/markets/data-hub
+15,G.5 Foreign Exchange Rates,31,True,http://www.federalreserve.gov/releases/g5/
+70,Monthly Treasury Inflation-Indexed Securities,30,False,
+201,International Indexes of Consumer Prices,30,False,http://www.bls.gov/fls/intl_consumer_prices.htm
+357,Hours of Wage and Salary Workers on Nonfarm Payrolls by Sector,30,True,http://www.bls.gov/lpc/hoursdatainfo.htm
+186,G.5A Foreign Exchange Rates,29,True,http://www.federalreserve.gov/releases/g5a/
+471,Manufactured Housing Survey,28,True,https://www.census.gov/programs-surveys/mhs.html
+62,Monetary Services Index (MSI),27,False,https://research.stlouisfed.org/msi/
+740,Survey of Regional Conditions and Expectations (SORCE),27,False,https://www.clevelandfed.org/indicators-and-data/survey-of-regional-conditions-and-expectations
+311,Currency and Coin Services,26,False,http://www.federalreserve.gov/paymentsystems/coin_data.htm
+458,Cotton Production in New England,26,False,https://www.nber.org/chapters/c1569.pdf
+480,Total Energy,24,True,https://www.eia.gov/totalenergy/data/monthly/#summary
+313,Sticky Price CPI,24,True,https://www.frbatlanta.org/research/inflationproject/stickyprice/
+302,Cleveland Financial Stress Index,23,True,https://www.clevelandfed.org/en/newsroom-and-events/publications/economic-commentary/economic-commentary-archives/2012-economic-commentaries/ec-201204-the-cleveland-financial-stress-index-a-tool-for-monitoring-financial-stability.aspx
+262,Failures and Assistance Transactions,22,False,https://banks.data.fdic.gov/explore/failures?aggReport=detail&displayFields=NAME%2CCERT%2CFIN%2CCITYST%2CFAILDATE%2CSAVR%2CRESTYPE%2CCOST%2CRESTYPE1%2CCHCLASS1%2CQBFDEP%2CQBFASSET&endFailYear=2021&sortField=FAILDATE&sortOrder=desc&startFailYear=2012
+34,Truflation: Real-time Inflation Indexes,21,False,https://truflation.com/indexes?tags=FRED
+200,CBOE Market Statistics,21,False,http://www.cboe.com/data/mktstat.aspx
+491,"The Effects of the 1930s HOLC ""Redlining"" Maps",20,False,https://www.chicagofed.org/publications/working-papers/2017/wp2017-12
+1033,Select time series based on the U.S. Survey of Working Arrangements and Attitudes (SWAA),20,False,https://wfhresearch.com/data/
+473,Optimal Blue Mortgage Market Indices,17,False,https://www2.optimalblue.com/obmmi/
+494,Chicago Fed Advance Retail Trade Summary,17,True,https://www.chicagofed.org/publications/carts/index
+426,U.S. Treasury-Owned Gold,16,False,https://fiscaldata.treasury.gov/datasets/status-report-government-gold-reserve/u-s-treasury-owned-gold
+173,BEA Regions Housing Units Authorized By Building Permits,16,False,https://www.census.gov/construction/bps/
+488,Brave-Butters-Kelley Indexes,16,True,https://www.ibrc.indiana.edu/bbki/
+742,Bankrate Monitor (BRM) National Index,15,False,
+269,National Accounts of Japan,15,True,http://www.esri.cao.go.jp/en/sna/menu.html
+489,AD&Co US Mortgage High Yield Index,15,True,https://www.ad-co.com/riskvaldynamics#crt-index
+23,Ramp AI Index,14,False,https://ramp.com/data/ai-index
+263,Debt to Gross Domestic Product Ratios,13,False,
+79,St. Louis Bi-Weekly Reserves and Monetary Base,13,False,http://research.stlouisfed.org/publications/usfd/
+395,Families and Living Arrangements,13,False,https://www.census.gov/topics/families/families-and-households.html
+264,"Weekly U.S. and State Bond Prices, 1855-1865",12,False,
+459,Survey of Business Uncertainty,12,True,https://www.atlantafed.org/research-and-data/surveys/business-uncertainty
+78,St. Louis Monthly Reserves and Monetary Base,12,False,http://research.stlouisfed.org/publications/mt/
+80,Treasury Bulletin,12,True,http://www.fiscal.treasury.gov/fsreports/rpt/treasBulletin/treasBulletin_home.htm
+372,Chicago Fed Survey of Economic Conditions,12,True,https://www.chicagofed.org/research/data/cfsec/current-data
+87,Transitional Euro Country Exchange Rates,11,False,
+504,Historical Overnight AMERIBOR Unsecured Interest Rate,11,True,https://ameribor.net/
+131,G.13 Selected Interest Rates,10,True,http://federalreserve.gov/releases/g13/
+281,"Supplemental Estimates, Underlying Detail Tables",10,True,https://apps.bea.gov/iTable/index_UD.cfm
+306,Swiss National Bank Historical Time Series,9,True,https://www.snb.ch/en/iabout/stat/statrep/statpubdis/id/statpub_histz_arch#t3
+345,Research Consumer Price Index,9,False,https://www.bls.gov/cpi/research-series/r-cpi-e-home.htm
+295,Sticky Wages and Sectoral Labor Comovement,9,False,http://dx.doi.org/10.1016/j.jedc.2008.08.003
+378,Federal Funds Data,9,False,https://apps.newyorkfed.org/markets/autorates/fed%20funds
+180,Unemployment Insurance Weekly Claims Report,9,True,http://www.dol.gov/ui/data.pdf
+1132,Dallas Fed Energy Survey,8,False,https://www.dallasfed.org/research/surveys/des/about
+315,Current Median CPI,8,True,https://www.clevelandfed.org/indicators-and-data/median-cpi
+505,Community Bank Sentiment Index,8,True,https://www.csbs.org/cbindex
+738,Quits and Layoffs to Nonemployment Based on the Consumer Population Survey (CPS),8,True,https://sites.google.com/qlmonthly.com/home/data
+492,SONIA Interest Rate Benchmark,7,True,https://www.bankofengland.co.uk/markets/sonia-benchmark
+502,Euro Short Term Rate,7,True,https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_short-term_rate/html/index.en.html
+185,Interest Rate on Reserve Balances,7,False,http://www.federalreserve.gov/monetarypolicy/reqresbalances.htm
+219,Chicago Fed National Activity Index,7,True,https://www.chicagofed.org/research/data/cfnai/current-data
+460,Seasonal Factors for Domestic Auto and Truck Production,7,True,https://www.federalreserve.gov/releases/g17/mvsf.htm
+363,Monthly Treasury Statement,6,True,https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-outlays-and-the-deficit-surplus-of-the-u-s-government
+427,Moody's Daily Corporate Bond Yield Averages,6,False,
+342,Natural Gas Spot and Futures Prices (NYMEX),6,True,https://www.eia.gov/dnav/ng/ng_pri_fut_s1_d.htm
+705,Financial and Real Uncertainty Indexes,6,True,https://www.sydneyludvigson.com/macro-and-financial-uncertainty-indexes
+736,Visa Spending Momentum Index,6,True,https://usa.visa.com/partner-with-us/visa-consulting-analytics/spending-momentum-index.html
+375,Overnight Bank Funding Rate Data,6,False,https://www.newyorkfed.org/markets/reference-rates/obfr
+445,Secured Overnight Financing Rate Data,6,True,https://www.newyorkfed.org/markets/reference-rates/sofr
+221,Chicago Fed National Financial Conditions Index,6,False,https://www.chicagofed.org/publications/nfci/index
+245,Summary Measures of the Foreign Exchange Value of the Dollar,6,True,http://www.federalreserve.gov/releases/h10/summary/default.htm
+1105,Tri-Party General Collateral Rate Data,6,False,https://www.newyorkfed.org/markets/reference-rates/tgcr
+396,G.17.2 Retail Instalment Credit at Furniture and Household Appliance Stores,6,True,
+170,U.S. Foreign Exchange Intervention,6,False,
+61,Money Zero Maturity (MZM),5,False,http://research.stlouisfed.org/publications/mt/
+292,Chicago Fed Midwest Manufacturing Index,5,True,https://www.chicagofed.org/publications/cfmmi/index
+2,Risk-On Risk-Off Index,5,True,https://www.kansascityfed.org/data-and-trends/risk-on-risk-off-index/
+81,Fiscal Year Budget Data,5,False,https://www.whitehouse.gov/omb/historical-tables/
+305,Swiss National Bank Monthly Statistical Bulletin,5,True,https://data.snb.ch/en
+483,SOFR Averages and Index Data,4,True,https://www.newyorkfed.org/markets/reference-rates/sofr-averages-and-index
+320,Tech Pulse,4,True,https://www.frbsf.org/economic-research/publications/economic-letter/2009/january/tech-pulse-index/
+282,"Supplemental Estimates, Underlying Detail Tables, Spliced Series",4,False,
+301,Real Money Stock Measures,4,False,
+89,Household Debt Service Ratios,4,True,https://www.federalreserve.gov/releases/DSR/
+121,H.6 Historical Data,4,False,http://www.federalreserve.gov/releases/h6/hist/
+254,Travel Volume Trends,4,False,http://www.fhwa.dot.gov/policyinformation/travel_monitoring/tvt.cfm
+172,Japan Foreign Exchange Intervention,4,False,http://www.mof.go.jp/english/international_policy/reference/feio/
+179,Quarterly Retail E-Commerce Sales,4,True,http://www.census.gov/mrts/www/ecomm.html
+168,Swiss Foreign Exchange Intervention,4,False,
+187,St. Louis Fed Financial Stress Index,4,False,
+472,Daily Federal Funds Rate,4,False,https://research.stlouisfed.org/wp/more/2020-016
+441,Coinbase Cryptocurrencies,4,False,https://www.coinbase.com/charts?locale=en-US
+197,Dow Jones Averages,4,False,https://us.spindices.com/index-family/us-equity/dow-jones-averages
+99,Budget and Economic Outlook,4,True,http://www.cbo.gov/topics/budget/budget-and-economic-outlook
+101,FOMC Press Release,4,True,http://www.federalreserve.gov/fomc/
+364,St. Louis Fed Price Pressures Measures,4,False,
+484,Key ECB Interest Rates,3,True,https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html
+30,Kansas City Fed Model-based Natural Rate of Interest,3,False,https://www.kansascityfed.org/data-and-trends/kansas-city-fed-model-based-natural-rate-of-interest-and-natural-unemployment-rate/
+383,Market Value of U.S. Government Debt,3,True,http://www.dallasfed.org/research/econdata/govdebt.cfm
+122,H.4.1 Factors Affecting Reserve Balances (data not included in press release),3,False,
+193,Money Velocity,3,False,
+323,Trimmed Mean PCE Inflation Rate,3,True,http://www.dallasfed.org/research/pce/
+63,M2 Related Series,3,False,http://research.stlouisfed.org/publications/mt/
+91,Surveys of Consumers,3,True,http://www.sca.isr.umich.edu/
+31,Kansas City Fed Model-based Natural Unemployment Rate,3,False,https://www.kansascityfed.org/data-and-trends/kansas-city-fed-model-based-natural-rate-of-interest-and-natural-unemployment-rate/
+769,"Fujita, Moscarini, and Postel-Vinay Employer-to-Employer Transition Probability",3,True,https://www.philadelphiafed.org/surveys-and-data/macroeconomic-data/employer-to-employer-transition-probability
+670,Macroeconomic Uncertainty Index for United States,3,True,https://www.sydneyludvigson.com/macro-and-financial-uncertainty-indexes
+7,RecessionRisk.com,2,False,https://recessionrisk.com/
+456,Sahm Rule Recession Indicator,2,False,http://www.hamiltonproject.org/assets/files/Sahm_web_20190506.pdf
+605,Underlying Inflation Gauge (UIG),2,True,https://www.newyorkfed.org/research/policy/underlying-inflation-gauge
+26,Median PCE Inflation,2,False,https://www.clevelandfed.org/indicators-and-data/median-pce-inflation
+165,Australian Foreign Exchange Transactions,2,False,
+166,German Foreign Exchange Intervention,2,False,
+59,National Population Estimates,2,False,http://www.census.gov/popest/
+103,Discount Rate Meeting Minutes,2,True,http://www.federalreserve.gov/monetarypolicy/discountrate.htm
+371,Hornstein-Kudlyak-Lange Non-Employment Index,2,True,https://www.richmondfed.org/research/national_economy/non_employment_index
+373,GDP-Based Recession Indicator Index,2,True,http://econbrowser.com/recession-index
+82,Economic Report of the President,2,True,https://www.gpo.gov/fdsys/browse/collection.action?collectionCode=ERP
+341,Kansas City Fed Labor Market Conditions Indicators,2,True,https://www.kansascityfed.org/data-and-trends/labor-market-conditions-indicators/
+280,Cass Freight Index Report,2,True,http://www.cassinfo.com/Transportation-Expense-Management/Supply-Chain-Analysis/Transportation-Indexes/Cass-Freight-Index.aspx
+271,Weekly Financial Statements of the Eurosystem,2,True,https://www.ecb.europa.eu/press/annual-reports-financial-statements/wfs/html/index.en.html
+283,H.3 Aggregate Reserves of Depository Institutions and the Monetary Base  (data not included in press release),2,False,
+236,Monthly Housing Affordability Index,2,True,https://www.nar.realtor/research-and-statistics/housing-statistics/housing-affordability-index
+355,Minimum Wage Rates,2,False,http://www.dol.gov/whd/minimumwage.htm
+102,Wall Street Journal,2,True,http://online.wsj.com/public/us
+92,Selected Real Retail Sales Series,2,False,
+287,Nikkei Indexes,1,False,http://indexes.nikkei.co.jp/en/nkave/index/profile?idx=nk225
+106,M2 Own Rate,1,False,
+105,St. Louis Weekly Reserves and Monetary Base,1,False,http://research.stlouisfed.org/publications/usfd/
+104,Federal Reserve Bulletin,1,True,https://www.federalreserve.gov/publications/bulletin.htm
+268,United Kingdom Main Aggregates of National Accounts,1,True,http://www.ons.gov.uk/ons/taxonomy/search/index.html?newquery=*&nscl=Main+Aggregates+of+National+Accounts&nscl-orig=Main+Aggregates+of+National+Accounts&content-type=publicationContentTypes&sortDirection=DESCENDING&sortBy=pubdate
+499,EONIA: Euro Interbank Offered Rate,1,False,https://sdw.ecb.europa.eu/browse.do?node=9689692
+261,U.S. Recession Probabilities,1,True,https://jeremypiger.com/recession_probs/
+487,Index of Global Real Economic Activity,1,True,https://www.dallasfed.org/research/igrea
+4,Kansas City Fed Policy Rate Skew,1,True,https://www.kansascityfed.org/data-and-trends/kansas-city-fed-policy-rate-skew/
+270,Bankstats (Monetary & Financial Statistics),1,True,https://www.bankofengland.co.uk/statistics/tables
+274,University of Louisville and Oklahoma State University: LoDI National Index,1,True,http://uofllogistics.org/?project=the-lodi-index
+266,Bank of Japan Accounts,1,True,http://www.boj.or.jp/en/statistics/boj/other/ac/index.htm/
+198,Kansas City Financial Stress Index,1,True,https://www.kansascityfed.org/data-and-trends/kansas-city-financial-stress-index/
+394,Spliced Oil Price,1,True,
+400,St. Louis Fed Economic News Index,1,False,https://fraser.stlouisfed.org/title/review-federal-reserve-bank-st-louis-820/fourth-quarter-2016-620800?page=18
+94,"Survey of Secondary Market Prices and Yields, and Interest Rates for Home Loans",1,True,
+100,Seasonal Credit Rate,1,False,https://www.frbdiscountwindow.org/Home/Pages/Discount-Rates/Historical-Discount-Rates
+189,Standard & Poors,1,False,https://www.spglobal.com/spdji/en/indices/equity/sp-500/#overview
+337,Federal Reserve Board of Governors Labor Market Conditions Index,1,False,http://www.federalreserve.gov/econresdata/notes/feds-notes/2014/updating-the-labor-market-conditions-index-20141001.html
+64,Long-Term U.S. Treasury Securities - Market Yield,1,False,
+178,Mexican Foreign Exchange Intervention,1,False,
+440,Coinbase Index,1,False,https://am.coinbase.com/index
+167,Italian Foreign Exchange Intervention,1,False,
+169,Turkish Foreign Exchange Intervention,1,False,
+465,Weekly Economic Index (Lewis-Mertens-Stock),1,True,https://www.dallasfed.org/research/wei
+739,Kansas City Fed Policy Rate Uncertainty,1,True,https://www.kansascityfed.org/data-and-trends/kansas-city-fed-policy-rate-uncertainty/
+737,National Housing Survey,1,True,https://www.fanniemae.com/research-and-insights/surveys-indices/national-housing-survey
+28,Consumer Price Index Excluding Energy Commodities,1,False,
+29,Personal Consumption Expenditures Excluding Energy Goods,1,False,

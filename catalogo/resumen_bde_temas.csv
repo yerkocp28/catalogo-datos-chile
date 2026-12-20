@@ -1,0 +1,30 @@
+﻿Prefijo,Tema,Diaria,Mensual,Trimestral,Anual,Total,Vigentes,Usadas
+F012,Indicadores internacionales (FMI),0,0,0,1,1,1,0
+F013,Estabilidad financiera: volatilidad e índices bursátiles,0,8,0,0,8,8,0
+F019,Economía internacional y materias primas,57,156,29,70,312,280,9
+F021,Agregados monetarios,25,179,3,5,212,133,0
+F022,"Tasas de interés, operaciones del BCCh y balances bancarios",741,2002,6,66,2815,1762,1370
+F029,"Mercado cambiario formal, derivados e indicadores de estrés",14,317,10,0,341,299,0
+F032,Cuentas nacionales: PIB por actividad e Imacec,0,274,1345,365,1984,474,4
+F033,"Cuentas nacionales: gasto, demanda e inversión",0,0,1547,993,2540,552,0
+F034,"Indicadores sectoriales, vivienda y comercio",38,843,72,313,1266,1123,5
+F035,PIB regional,0,194,432,2731,3357,1964,0
+F038,Cuentas nacionales por sector institucional,0,0,4024,0,4024,1537,0
+F039,Stock de capital,0,0,0,232,232,82,0
+F049,Mercado laboral y población,0,479,54,302,835,525,1
+F051,Finanzas públicas,0,412,278,132,822,656,0
+F061,Balanza de pagos,0,237,119,359,715,0,0
+F062,Posición de inversión internacional y reservas,1,9,57,0,67,41,0
+F065,Deuda externa,0,124,91,0,215,1,0
+F068,Comercio exterior,126,465,326,218,1135,1007,0
+F072,Tipos de cambio por moneda,125,0,0,0,125,118,6
+F073,"Tipo de cambio multilateral, UF e índices de precios externos",7,32,0,29,68,33,4
+F074,Índice de precios al consumidor (IPC),0,359,0,1,360,61,2
+F075,Índice de precios del productor (IPP),0,554,0,0,554,5,0
+F076,Índice de precios al por mayor (IPM),0,1047,0,0,1047,0,0
+F089,"Encuestas: expectativas, crédito bancario y empresas",36,201,426,0,663,553,7
+F099,Derivados cambiarios: transacciones y saldos,704,1252,0,0,1956,1947,0
+G034,Indicadores sectoriales de gremios,0,10,0,0,10,2,0
+G049,Índices de remuneraciones (INE),0,108,0,0,108,86,0
+G073,Medidas de inflación subyacente,1,48,0,0,49,25,4
+G089,Índice mensual de confianza empresarial (IMCE),0,54,0,0,54,54,0
