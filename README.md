@@ -5,12 +5,16 @@ Mapa de toda la información disponible en las cuatro fuentes de datos de los pr
 hipotecario): el Banco Central de Chile, la CMF, FRED y mindicador.cl. Indica qué hay en cada una, cómo
 se pide y qué parte ya usa cada proyecto.
 
+**Ver en línea:**
+- [Explorador del catálogo](https://yerkocp28.github.io/catalogo-datos-chile/catalogo/explorador.html)
+- [Diagrama del flujo de datos](https://yerkocp28.github.io/catalogo-datos-chile/flujo/flujo_datos.html)
+
 ## Qué incluye
 
 | Pieza | Para qué sirve |
 |---|---|
-| [catalogo/explorador.html](catalogo/explorador.html) | Buscador de todas las series en una sola página, sin servidor ni internet. Filtra por fuente, tema, frecuencia, vigencia y uso. |
-| [flujo/flujo_datos.html](flujo/flujo_datos.html) | Diagrama del recorrido de los datos: APIs → clientes de `dsaplicado` → cachés → proyectos → apps y reportes. |
+| [catalogo/explorador.html](catalogo/explorador.html) ([en línea](https://yerkocp28.github.io/catalogo-datos-chile/catalogo/explorador.html)) | Buscador de todas las series en una sola página. También funciona descargado, sin servidor ni internet. Filtra por fuente, tema, frecuencia, vigencia y uso. |
+| [flujo/flujo_datos.html](flujo/flujo_datos.html) ([en línea](https://yerkocp28.github.io/catalogo-datos-chile/flujo/flujo_datos.html)) | Diagrama del recorrido de los datos: APIs → clientes de `dsaplicado` → cachés → proyectos → apps y reportes. |
 | [catalogo/](catalogo/) | Tablas CSV con una fila por serie, cuadro, publicación o categoría. Se abren en Excel con tildes correctas. |
 | [docs/](docs/) | Guía de cada fuente: acceso, límites, cómo leer los códigos, qué temas cubre y ejemplos en Python. |
 
